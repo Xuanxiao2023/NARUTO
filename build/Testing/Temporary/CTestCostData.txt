@@ -1,0 +1,9 @@
+naruto_battle_smoke 54 0.00443889
+naruto_enemy_ai 53 0.00109893
+naruto_cli_smoke 54 0.00842061
+naruto_campaign_unit 52 0.0281701
+naruto_campaign_engine 51 0.0316316
+naruto_node_cli_smoke 38 0.0891818
+naruto_tui_render 33 0.0104515
+naruto_web_smoke 29 0.105383
+---

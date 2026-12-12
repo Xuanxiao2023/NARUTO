@@ -1,0 +1,484 @@
+Start testing: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+----------------------------------------------------------
+1/8 Testing: naruto_battle_smoke
+1/8 Test: naruto_battle_smoke
+Command: "D:/Harness/Game/NARUTO/build/test_battle.exe" "--cards" "D:/Harness/Game/NARUTO/data/cards.json"
+Directory: D:/Harness/Game/NARUTO/build
+"naruto_battle_smoke" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+[PASS] card database contains 232 cards
+[PASS] all card ids are unique
+[PASS] every declarative effect action is registered
+[PASS] card database has a substantial effect graph
+[PASS] B01 metadata loaded
+[PASS] UZ52 Hiraishin tag loaded
+[PASS] UC57 Izanagi tag loaded
+[PASS] SM02 summon spec loaded
+[PASS] SC03 scroll loaded
+[PASS] three clones each deal 3+floor(10/2)
+[PASS] end-turn result reports clone volley
+[PASS] clone volley does not consume clones
+[PASS] B01 can be played
+[PASS] B01 costs 1
+[PASS] taijutsu card gains clones*2 bonus damage
+[PASS] taijutsu combo does not consume clones
+[PASS] block absorbs damage before clone shield
+[PASS] one clone negates the remaining single hit
+[PASS] clone shield consumes one clone
+[PASS] clone shield prevents all HP loss
+[PASS] multi-hit attack consumes one clone for its first hit
+[PASS] second hit reaches HP after clone is gone
+[PASS] Hiraishin marks cap at 3
+[PASS] UZ52 can be played while marked
+[PASS] UZ52 deals 26 marked damage
+[PASS] UZ52 ignores 50 block
+[PASS] block is untouched by Hiraishin damage
+[PASS] UZ52 consumes one mark
+[PASS] UZ51 becomes free against a marked target
+[PASS] UZ51 is actually paid as 0 chakra
+[PASS] blindness stacks apply
+[PASS] each blindness stack reduces max HP by 2
+[PASS] current HP is clamped by effective max HP
+[PASS] blindness reduces accuracy by 3% per stack
+[PASS] Eternal Mangekyo clears blindness
+[PASS] Eternal Mangekyo grants permanent blindness immunity
+[PASS] blindness max-HP penalty is gone after Eternal Mangekyo
+[PASS] Izanagi can be armed
+[PASS] Izanagi status is present
+[PASS] lethal damage is converted by Izanagi
+[PASS] Izanagi revives at 50% of max HP
+[PASS] Izanagi costs 10 permanent blindness stacks
+[PASS] Izanagi blindness reduces future max HP
+[PASS] Izanagi is consumed
+[PASS] player survives due to Izanagi
+[PASS] B14 can be played
+[PASS] B14 creates no shadow-clone entity
+[PASS] B14 grants PHANTOM_EVASION
+[PASS] PHANTOM_DRAW starts armed
+[PASS] phantom evasion can dodge an attack
+[PASS] B14 draws one card only after a successful dodge
+[PASS] phantom draw persists through the turn
+[PASS] one missing eye reduces base accuracy by 15%
+[PASS] one missing eye seals dual Kamui
+[PASS] one missing eye seals double-eye resonance
+[PASS] fire ninjutsu remains playable with one eye
+[PASS] Susanoo remains playable with one eye
+[PASS] Izanagi is playable with one intact eye
+[PASS] Izanagi consumes the second eye
+[PASS] blindness still permits fire ninjutsu tagged cards
+[PASS] blindness seals ordinary doujutsu
+[PASS] blindness does not seal Susanoo
+[PASS] blindness blocks further Izanagi
+[PASS] eternal Mangekyo remains available as the cure
+[PASS] eternal Mangekyo can be played while blind
+[PASS] eternal Mangekyo restores both eyes
+[PASS] Izanami can be played through control immunity
+[PASS] Izanami bypasses conventional genjutsu immunity
+[PASS] Izanami also applies forced stun
+[PASS] Izanami consumes one eye
+[PASS] UC79 can be played
+[PASS] UC79 arms the delayed meteor
+[PASS] UC79 second meteor lands for 45
+[PASS] UC79 second meteor stuns the target
+[PASS] SM03 can be summoned
+[PASS] one summon occupies the independent summon slot
+[PASS] SM03 on-summon Taijutsu buff is applied
+[PASS] summon on-turn-end attack resolves
+[PASS] summon remains active while duration lasts
+[PASS] SC03 can be used from the scroll slot
+[PASS] SC03 restores 2 chakra with zero cost
+[PASS] SC03 draws one card
+[PASS] SC03 enters a 4-turn cooldown
+[PASS] scroll cannot be used again during cooldown
+[PASS] UZ05 requires at least three clones
+[PASS] UZ05 becomes playable with three clones
+[PASS] Sage Mode accepts 50 nature energy
+[PASS] Sage Mode is entered
+[PASS] Sage Mode grants +8 all damage
+[PASS] every non-scroll card executes without an exception or rule failure
+[PASS] all 216 non-scroll cards were executed
+[PASS] scroll cards are exercised through the separate scroll path
+[PASS] every scroll executes from the secret-scroll slot
+[PASS] all 16 scroll cards were executed
+
+94/94 checks passed
+<end of output>
+Test time =   0.24 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_battle_smoke" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_battle_smoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+2/8 Testing: naruto_enemy_ai
+2/8 Test: naruto_enemy_ai
+Command: "D:/Harness/Game/NARUTO/build/test_enemy_ai.exe" "--cards" "D:/Harness/Game/NARUTO/data/cards.json" "--tokens" "D:/Harness/Game/NARUTO/data/tokens.json" "--enemies" "D:/Harness/Game/NARUTO/data/enemies.json"
+Directory: D:/Harness/Game/NARUTO/build
+"naruto_enemy_ai" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+[PASS] enemy database has 37 entries
+[PASS] M1_01 loads
+[PASS] boss loads
+[PASS] true final boss loads
+[PASS] Pain has three stages
+[PASS] every enemy skill has a valid attack_type and is_ranged metadata
+[PASS] every enemy skill effect action is implemented
+[PASS] SEQ AI loops S1 -> S2 -> S3 -> S1
+[PASS] WEIGHT AI can select more than one skill
+[PASS] player survives the weighted AI sample
+[PASS] PHASE transition changes the skill set
+[PASS] White uses the rebalanced 115 HP
+[PASS] White uses the rebalanced 14 speed
+[PASS] White starts with 3 mirrors x 6 shield
+[PASS] White starts with three mirrors
+[PASS] three mirrors provide 30% dodge total
+[PASS] one mirror absorbs 6 without halving shield damage
+[PASS] a 6-shield hit shatters one mirror
+[PASS] shattering one mirror lowers dodge by 10
+[PASS] damage fully absorbed by a mirror never reaches the body
+[PASS] second mirror takes 6 shield damage
+[PASS] second mirror shatters at 6 damage
+[PASS] all three mirrors can be broken
+[PASS] zero mirrors remain after the third break
+[PASS] breaking all mirrors removes their dodge bonus
+[PASS] breaking mirrors still deals no body damage
+[PASS] after all mirrors are gone, body damage is no longer reduced
+[PASS] overflow consumes all 18 mirror shield
+[PASS] only 25%-reduced overflow reaches the body
+[PASS] basic kunai is playable
+[PASS] basic kunai is playable
+[PASS] basic kunai is playable
+[PASS] basic kunai is playable
+[PASS] non-Hiraishin basic attacks can break mirrors and damage White
+[PASS] reinforcement test starts with broken mirrors
+[PASS] below 50% HP White restores up to two mirrors once
+[PASS] two restored mirrors provide 12 shield
+[PASS] White cannot loop full mirror refreshes every few turns
+[PASS] Danzo consumes one of five Izanagi eyes
+[PASS] Danzo revives at 55 HP
+[PASS] Danzo remains alive after lethal damage
+[PASS] Pain transitions to stage 2
+[PASS] Pain stage 2 name is active
+[PASS] Pain stage 2 starts at 120 HP
+[PASS] Pain transitions to the Tendo stage
+[PASS] Pain Tendo starts at 200 HP
+[PASS] Shinra Tensei arms a reflection window
+[PASS] ninjutsu resolves during the Shinra window
+[PASS] reflected ninjutsu does not damage Pain
+[PASS] reflected ninjutsu damages the player
+[PASS] Obito takes damage on odd turn 1
+[PASS] turn advances to 2
+[PASS] Obito's even-turn Kamui ignores normal damage
+[PASS] Izanami skips the enemy action and self-damages 10
+[PASS] Izanami is reported as the last enemy action
+[PASS] Izanami last action has a concrete description
+[PASS] enemy intent description is populated
+[PASS] enemy passive description is populated
+[PASS] UZ47 can be armed
+[PASS] UZ47 absorbs a real ninjutsu hit
+[PASS] UZ47 converts absorbed damage into block
+[PASS] UZ47 grants one chakra
+[PASS] B05 can be placed
+[PASS] B05 trap detonates for 10
+[PASS] B05 trap applies burn 2
+[PASS] B12 can be placed
+[PASS] B12 caltrops counter melee for 5
+[PASS] B12 caltrops slow the attacker
+[PASS] UZ54 can be armed
+[PASS] UZ54 absorbs a ranged ultimate
+[PASS] UC12 can be armed
+[PASS] UC12 reflects a full attack
+[PASS] UC12 negates reflected damage
+[PASS] UC48 can be armed
+[PASS] UC48 applies black flame to melee attackers
+[PASS] UC29 can be armed
+[PASS] UC29 reflects genjutsu
+[PASS] UC29 negates genjutsu damage
+[PASS] B04 can be played
+[PASS] B04 does not consume chakra
+[PASS] B04 draws when no attack was played
+[PASS] B04 grants next-turn chakra after the reset
+[PASS] B02 can be played as the first tool
+[PASS] B17 can follow another tool
+[PASS] B17 doubles after another tool
+[PASS] real enemy NINJUTSU is absorbed by UZ47
+[PASS] real enemy NINJUTSU grants UZ47 chakra
+[PASS] absorbed enemy ninjutsu deals no HP damage
+[PASS] UZ63 can be played
+[PASS] UZ63 adds 40 nature energy
+[PASS] UZ63 auto-enters Sage Mode at 100
+[PASS] B18 can be played
+[PASS] B18 puts tool cards into hand
+[PASS] M2_04 shuffles a spore curse into the draw pile
+[PASS] E3_02 shuffles a clay-bomb curse into the draw pile
+[PASS] clay-bomb curse applies its on-draw penalty
+[PASS] UZ49 can be played before recycling
+[PASS] UZ59 can recycle a Hiraishin card
+[PASS] UZ59 returns a Hiraishin card from discard
+[PASS] B16 can be played
+[PASS] B01 can follow B16
+[PASS] B16 boosts the next attack by 50%
+[PASS] UZ10 can be played
+[PASS] clone shield counter deals 6
+[PASS] UC21 can copy the last enemy skill
+[PASS] UC21 creates a copied skill card
+[PASS] UC24 can be played
+[PASS] UC24 critical deals 16+8 after an enemy attack
+[PASS] B20 can be played
+[PASS] B20 heals when it discards a curse
+[PASS] B20 discards a curse in preference to a normal card
+[PASS] UZ72 can be played
+[PASS] UZ72 shuffles curse cards into the draw pile
+[PASS] drawing a curse triggers its on-draw penalty
+[PASS] B39 can be played
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 preserves relic/form/positive buffs
+[PASS] B39 removes exactly one negative, leaving the other
+[PASS] SM07 can be summoned
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 preserves relic/form/positive buffs
+[PASS] SM07 removes at most two negatives, leaving one
+[PASS] UC42 can be played
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 preserves relic/form/positive buffs
+[PASS] UC42 clears only the two negative statuses
+[PASS] SC08 can be used
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 preserves relic/form/positive buffs
+[PASS] SC08 removes its targeted negative statuses only
+[PASS] SC14 can be used
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 preserves relic/form/positive buffs
+[PASS] SC14 removes its control/debuff targets only
+[PASS] UZ67 can be played in Sage Mode
+[PASS] UZ67 applies GENJUTSU_CONFUSE
+[PASS] confused enemy deals zero HP damage to the player
+[PASS] confused enemy damages itself instead
+[PASS] GENJUTSU_CONFUSE loses one stack at enemy turn end
+[PASS] STUN still cancels the enemy attack
+[PASS] EV12 retain cap reaches the engine
+[PASS] EV12 adds saved chakra after the next-turn reset
+[PASS] EV12 next turn starts normally
+[PASS] EV12A form discount lowers the real hand cost
+[PASS] EV12A discounted card is playable
+[PASS] EV12A discounted card pays zero chakra
+[PASS] UZ01 can be played
+[PASS] UZ01 adds one temporary Kunai
+[PASS] UZ01 temporary Kunai has a 0 instance cost
+[PASS] UZ01 temporary Kunai is marked temporary
+[PASS] UZ01 temporary Kunai exhausts after play
+[PASS] UZ01 temporary Kunai has a display suffix
+[PASS] 0-cost temporary Kunai can be played with 0 chakra
+[PASS] temporary Kunai deals 6+clone combo damage
+[PASS] temporary Kunai is exiled, not discarded
+[PASS] temporary Kunai does not enter discard
+[PASS] UZ50 can be played
+[PASS] UZ50 adds a temporary Kunai
+[PASS] UZ50 temporary Kunai costs 0
+[PASS] SC13 can follow a real card
+[PASS] SC13 can be used from the scroll slot
+[PASS] SC13 creates a temporary copied card
+[PASS] UC21 can copy an enemy skill
+[PASS] UC21 copies the skill with a -1 cost delta
+[PASS] Kaguya starts in the lava space
+[PASS] Kaguya rotates space every three turns
+[PASS] ice space adds a chakra cost penalty
+
+192/192 checks passed
+<end of output>
+Test time =   0.06 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_enemy_ai" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_enemy_ai" time elapsed: 00:00:00
+----------------------------------------------------------
+
+3/8 Testing: naruto_cli_smoke
+3/8 Test: naruto_cli_smoke
+Command: "C:/msys64/ucrt64/bin/cmake.exe" "-E" "env" "NARUTO_CLI=D:/Harness/Game/NARUTO/build/naruto_cli.exe" "NARUTO_CARDS=D:/Harness/Game/NARUTO/data/cards.json" "NARUTO_ENEMIES=D:/Harness/Game/NARUTO/data/enemies.json" "NARUTO_TOKENS=D:/Harness/Game/NARUTO/data/tokens.json" "C:/Users/32288/AppData/Local/Programs/Python/Python313/python.exe" "D:/Harness/Game/NARUTO/python/test_engine_bridge.py"
+Directory: D:/Harness/Game/NARUTO/build
+"naruto_cli_smoke" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+test_01_state (__main__.EngineBridgeTest.test_01_state) ... ok
+test_02_card_play (__main__.EngineBridgeTest.test_02_card_play) ... ok
+test_03_hiraishin_mark (__main__.EngineBridgeTest.test_03_hiraishin_mark) ... ok
+test_04_end_turn (__main__.EngineBridgeTest.test_04_end_turn) ... ok
+test_05_enemy_ai_sequence (__main__.EngineBridgeTest.test_05_enemy_ai_sequence) ... ok
+test_06_boss_state (__main__.EngineBridgeTest.test_06_boss_state) ... ok
+test_07_error_is_json (__main__.EngineBridgeTest.test_07_error_is_json) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.121s
+
+OK
+<end of output>
+Test time =   0.45 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_cli_smoke" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_cli_smoke" time elapsed: 00:00:00
+----------------------------------------------------------
+
+4/8 Testing: naruto_campaign_unit
+4/8 Test: naruto_campaign_unit
+Command: "C:/Users/32288/AppData/Local/Programs/Python/Python313/python.exe" "D:/Harness/Game/NARUTO/python/test_campaign.py"
+Directory: D:/Harness/Game/NARUTO/build
+"naruto_campaign_unit" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+test_act_progression (__main__.CampaignTest.test_act_progression) ... ok
+test_all_status_keys_are_documented (__main__.CampaignTest.test_all_status_keys_are_documented) ... ok
+test_boss_difficulty_three_guard (__main__.CampaignTest.test_boss_difficulty_three_guard) ... ok
+test_combat_victory_and_reward (__main__.CampaignTest.test_combat_victory_and_reward) ... ok
+test_data_loads (__main__.CampaignTest.test_data_loads) ... ok
+test_difficulty_two_and_chaos (__main__.CampaignTest.test_difficulty_two_and_chaos) ... ok
+test_endless_scaling (__main__.CampaignTest.test_endless_scaling) ... ok
+test_event (__main__.CampaignTest.test_event) ... ok
+test_event_and_relic_rewards_reach_battle_setup (__main__.CampaignTest.test_event_and_relic_rewards_reach_battle_setup) ... ok
+test_lost_eyes_cross_battle_and_shop (__main__.CampaignTest.test_lost_eyes_cross_battle_and_shop) ... ok
+test_map_has_twelve_layers_and_boss (__main__.CampaignTest.test_map_has_twelve_layers_and_boss) ... ok
+test_relic_setup_hooks (__main__.CampaignTest.test_relic_setup_hooks) ... ok
+test_rest_camp_and_train (__main__.CampaignTest.test_rest_camp_and_train) ... ok
+test_save_and_load (__main__.CampaignTest.test_save_and_load) ... ok
+test_shop_and_relic (__main__.CampaignTest.test_shop_and_relic) ... ok
+test_true_final_at_difficulty_five (__main__.CampaignTest.test_true_final_at_difficulty_five) ... ok
+
+----------------------------------------------------------------------
+Ran 16 tests in 0.067s
+
+OK
+<end of output>
+Test time =   1.46 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_campaign_unit" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_campaign_unit" time elapsed: 00:00:01
+----------------------------------------------------------
+
+5/8 Testing: naruto_campaign_engine
+5/8 Test: naruto_campaign_engine
+Command: "C:/msys64/ucrt64/bin/cmake.exe" "-E" "env" "NARUTO_CLI=D:/Harness/Game/NARUTO/build/naruto_cli.exe" "NARUTO_CARDS=D:/Harness/Game/NARUTO/data/cards.json" "NARUTO_ENEMIES=D:/Harness/Game/NARUTO/data/enemies.json" "NARUTO_TOKENS=D:/Harness/Game/NARUTO/data/tokens.json" "C:/Users/32288/AppData/Local/Programs/Python/Python313/python.exe" "D:/Harness/Game/NARUTO/python/test_campaign_integration.py"
+Directory: D:/Harness/Game/NARUTO/build
+"naruto_campaign_engine" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+test_01_enter_combat_and_engine_state (__main__.CampaignEngineTest.test_01_enter_combat_and_engine_state) ... ok
+test_02_play_and_end_turn_through_campaign (__main__.CampaignEngineTest.test_02_play_and_end_turn_through_campaign) ... ok
+test_03_uz01_temporary_kunai_is_zero_cost_and_playable (__main__.CampaignEngineTest.test_03_uz01_temporary_kunai_is_zero_cost_and_playable) ... ok
+test_04_event_rewards_reach_engine (__main__.CampaignEngineTest.test_04_event_rewards_reach_engine) ... ok
+test_05_ev12_retain_chakra_in_engine (__main__.CampaignEngineTest.test_05_ev12_retain_chakra_in_engine) ... ok
+test_06_r17_relic_reaches_engine (__main__.CampaignEngineTest.test_06_r17_relic_reaches_engine) ... ok
+test_07_error_path (__main__.CampaignEngineTest.test_07_error_path) ... ok
+
+----------------------------------------------------------------------
+Ran 7 tests in 0.184s
+
+OK
+<end of output>
+Test time =   1.61 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_campaign_engine" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_campaign_engine" time elapsed: 00:00:01
+----------------------------------------------------------
+
+6/8 Testing: naruto_node_cli_smoke
+6/8 Test: naruto_node_cli_smoke
+Command: "C:/Users/32288/AppData/Roaming/fnm/node-versions/v26.13.1/installation/npm.cmd" "test"
+Directory: D:/Harness/Game/NARUTO/node_cli
+"naruto_node_cli_smoke" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+
+> naruto-roguelike-cli@0.3.0 test
+> node smoke_test.js
+
+[backend] ÂêØÂä®ÂêéÁ´ØÔºöpython D:\Harness\Game\NARUTO\python\campaign_manager.py
+[backend] FastAPI Â∑≤Â∞±Áª™„ÄÇ
+{
+  "ok": true,
+  "run_id": "4e4b4f2f424e",
+  "enemy": "ËçâÂøçÊØíÊúØÂ∏à",
+  "card": "Ëã¶Êó†Á™ÅÂà∫",
+  "damage": 6,
+  "turn": 2,
+  "battle_active": true
+}
+<end of output>
+Test time =   3.39 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_node_cli_smoke" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_node_cli_smoke" time elapsed: 00:00:03
+----------------------------------------------------------
+
+7/8 Testing: naruto_tui_render
+7/8 Test: naruto_tui_render
+Command: "C:/Users/32288/AppData/Roaming/fnm/node-versions/v26.13.1/installation/node.exe" "tui_render_test.js"
+Directory: D:/Harness/Game/NARUTO/node_cli
+"naruto_tui_render" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+{"ok":true,"width":96,"height":33}
+<end of output>
+Test time =   0.34 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_tui_render" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_tui_render" time elapsed: 00:00:00
+----------------------------------------------------------
+
+8/8 Testing: naruto_web_smoke
+8/8 Test: naruto_web_smoke
+Command: "C:/Users/32288/AppData/Roaming/fnm/node-versions/v26.13.1/installation/node.exe" "web_smoke_test.js"
+Directory: D:/Harness/Game/NARUTO/node_cli
+"naruto_web_smoke" start time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+Output:
+----------------------------------------------------------
+{
+  "ok": true,
+  "static": true,
+  "proxy": true,
+  "run_id": "d05638fe5272",
+  "enemy": "Èü≥Âøç‰æ¶ÂØüÂÖµ",
+  "card": "ÊõøË∫´ÊúØ",
+  "glossary_entries": 129,
+  "refresh_restore": true
+}
+<end of output>
+Test time =   3.06 sec
+----------------------------------------------------------
+Test Passed.
+"naruto_web_smoke" end time: Dec 12 17:13 ÷–π˙±Í◊º ±º‰
+"naruto_web_smoke" time elapsed: 00:00:03
+----------------------------------------------------------
+
+End testing: Dec 12 17:13 ÷–π˙±Í◊º ±º‰

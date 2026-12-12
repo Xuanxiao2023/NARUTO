@@ -1,0 +1,52 @@
+<!doctype html>
+<html lang="zh-CN">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="color-scheme" content="dark">
+  <title>火影忍者 · 忍界轮回</title>
+  <link rel="stylesheet" href="/styles.css">
+</head>
+<body>
+  <div id="app">
+    <header class="topbar">
+      <div class="brand">
+        <div class="eyebrow">NARUTO / ROGUELIKE</div>
+        <h1>火影忍者 <span>忍界轮回</span></h1>
+      </div>
+      <div id="runStats" class="run-stats">
+        <span class="stat-muted">等待开始</span>
+      </div>
+      <nav class="top-actions" aria-label="全局操作">
+        <button id="glossaryButton" class="ghost-button" type="button">词条图鉴 <kbd>G</kbd></button>
+        <button id="deckButton" class="ghost-button" type="button" disabled>卡组详情 <kbd>D</kbd></button>
+        <button id="helpButton" class="ghost-button" type="button">帮助 <kbd>?</kbd></button>
+        <button id="menuButton" class="ghost-button danger" type="button" disabled>返回主菜单</button>
+      </nav>
+    </header>
+
+    <main id="main" class="main">
+      <section id="bootView" class="view boot-view">
+        <div class="boot-card">
+          <div class="boot-mark">忍</div>
+          <h2>连接战斗引擎</h2>
+          <p id="bootStatus">正在检测本地 FastAPI 与 C++ 引擎...</p>
+          <div class="loader-line"><span></span></div>
+        </div>
+      </section>
+
+      <section id="menuView" class="view hidden" aria-live="polite"></section>
+
+      <section id="gameView" class="view hidden" aria-live="polite">
+        <div id="gameLayout" class="game-layout"></div>
+      </section>
+    </main>
+  </div>
+
+  <div id="modalRoot" class="modal-root hidden" role="dialog" aria-modal="true"></div>
+  <div id="tooltip" class="tooltip hidden" role="tooltip"></div>
+  <div id="toast" class="toast hidden" role="status"></div>
+
+  <script src="/app.js"></script>
+</body>
+</html>

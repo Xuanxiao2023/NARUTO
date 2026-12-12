@@ -1,0 +1,300 @@
+{
+  "schema_version": 1,
+  "events": [
+    {
+      "id": "EV01",
+      "name": "一乐拉面馆",
+      "text": "手打大叔端出一碗热气腾腾的叉烧拉面。",
+      "options": [
+        {
+          "id": "A",
+          "label": "吃豪华叉烧拉面（40 两）",
+          "description": "回满 HP，下一场战斗全攻 +3。",
+          "effects": {
+            "gold": -40,
+            "heal_full": true,
+            "next_battle_damage": 3
+          }
+        },
+        {
+          "id": "B",
+          "label": "帮忙打下手",
+          "description": "免费回复 20% HP。",
+          "effects": {
+            "heal_percent": 20
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV02",
+      "name": "妙木山虫子料理",
+      "text": "深作仙人端出一盘仍在扭动的虫子料理。",
+      "options": [
+        {
+          "id": "A",
+          "label": "勇敢吃下",
+          "description": "最大 HP +12，扣除 15 当前 HP；漩涡线获得仙术卡。",
+          "effects": {
+            "max_hp": 12,
+            "lose_hp_flat": 15,
+            "add_card_tag": "SAGE"
+          }
+        },
+        {
+          "id": "B",
+          "label": "礼貌拒绝",
+          "description": "获得 25 两。",
+          "effects": {
+            "gold": 25
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV03",
+      "name": "宇智波南贺神社石碑",
+      "text": "石碑上的古老瞳术在黑暗中缓缓流转。",
+      "options": [
+        {
+          "id": "A",
+          "label": "用瞳力强行解读",
+          "description": "获得随机传说瞳术/封印卡，失去 5 最大 HP。",
+          "effects": {
+            "add_random_rarity": "LEGENDARY",
+            "max_hp": -5
+          }
+        },
+        {
+          "id": "B",
+          "label": "仅默记碑文",
+          "description": "随机升级牌库中 1 张卡。",
+          "effects": {
+            "upgrade_random": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV04",
+      "name": "纲手的赌场",
+      "text": "纲手把骰子推到你面前：敢不敢赌一把？",
+      "options": [
+        {
+          "id": "A",
+          "label": "豪赌一把",
+          "description": "50% 获得 150 两与 1 个秘宝，否则失去所有金币。",
+          "effects": {
+            "gamble": "GYM"
+          }
+        },
+        {
+          "id": "B",
+          "label": "帮她还债换取医疗",
+          "description": "失去 50 两，移除牌库 1 张废牌。",
+          "effects": {
+            "gold": -50,
+            "remove_card": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV05",
+      "name": "大蛇丸的地下实验室",
+      "text": "培养皿中的柱间细胞正在缓慢跳动。",
+      "options": [
+        {
+          "id": "A",
+          "label": "接受柱间细胞实验",
+          "description": "获得持续回复，但牌库塞入 2 张细胞排异诅咒。",
+          "effects": {
+            "relic_random": "R17",
+            "curse_card": 2
+          }
+        },
+        {
+          "id": "B",
+          "label": "摧毁培养皿",
+          "description": "随机通灵契约升级。",
+          "effects": {
+            "summon_upgrade": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV06",
+      "name": "漩涡纳面堂废墟",
+      "text": "死神面具静静挂在残破的神龛上。",
+      "options": [
+        {
+          "id": "A",
+          "label": "戴上死神面具",
+          "description": "获得尸鬼封尽或稀有秘宝，扣除 30% 当前 HP。",
+          "effects": {
+            "add_card_id": "UZ43",
+            "relic_rarity": "RARE",
+            "lose_hp_percent": 30
+          }
+        },
+        {
+          "id": "B",
+          "label": "祭拜先祖",
+          "description": "回复 15 HP 并移除诅咒。",
+          "effects": {
+            "heal_flat": 15,
+            "remove_curse": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV07",
+      "name": "止水的悬崖遗嘱",
+      "text": "悬崖边只留下一句：守护木叶。",
+      "options": [
+        {
+          "id": "A",
+          "label": "感悟守护之瞳",
+          "description": "获得高级瞬身/幻术卡，速度永久 +3。",
+          "effects": {
+            "add_card_tag": "HIRAISHIN",
+            "speed": 3
+          }
+        },
+        {
+          "id": "B",
+          "label": "安静离开",
+          "description": "下一场战斗初始手牌 +2。",
+          "effects": {
+            "next_battle_draw": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV08",
+      "name": "忍具大师天天的铺子",
+      "text": "满墙的忍具在灯光下闪闪发亮。",
+      "options": [
+        {
+          "id": "A",
+          "label": "花费 60 两升级忍具",
+          "description": "将所有忍具牌升级为 + 版。",
+          "effects": {
+            "gold": -60,
+            "upgrade_tag": "TOOL"
+          }
+        },
+        {
+          "id": "B",
+          "label": "免费淘货",
+          "description": "随机获得 2 张通用忍具卡。",
+          "effects": {
+            "add_random_type": "TOOL",
+            "add_count": 2
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV09",
+      "name": "温泉偶遇自来也",
+      "text": "自来也正偷偷摸摸地取材。",
+      "options": [
+        {
+          "id": "A",
+          "label": "帮他取材",
+          "description": "获得 100 两并解锁 1 张特殊秘卷。",
+          "effects": {
+            "gold": 100,
+            "add_random_type": "SCROLL"
+          }
+        },
+        {
+          "id": "B",
+          "label": "一起泡温泉",
+          "description": "回复 35% HP。",
+          "effects": {
+            "heal_percent": 35
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV10",
+      "name": "波之国的回忆（桥上）",
+      "text": "同样的桥，同样的雾，只是人已不同。",
+      "options": [
+        {
+          "id": "A",
+          "label": "铭记忍道",
+          "description": "所有体术卡伤害永久 +2。",
+          "effects": {
+            "tag_damage": {
+              "TAIJUTSU": 2
+            }
+          }
+        },
+        {
+          "id": "B",
+          "label": "磨砺手里剑",
+          "description": "所有忍具卡伤害永久 +2。",
+          "effects": {
+            "tag_damage": {
+              "TOOL": 2
+            }
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV11",
+      "name": "晓组织的招募信",
+      "text": "信上只有一枚红云印记与一个坐标。",
+      "options": [
+        {
+          "id": "A",
+          "label": "伪装潜入",
+          "description": "立刻进入精英战，战后奖励翻倍。",
+          "effects": {
+            "elite_encounter": true,
+            "double_next_reward": true
+          }
+        },
+        {
+          "id": "B",
+          "label": "撕毁信件",
+          "description": "安全离开，删 1 张牌。",
+          "effects": {
+            "remove_card": 1
+          }
+        }
+      ]
+    },
+    {
+      "id": "EV12",
+      "name": "六道仙人的残影",
+      "text": "老人问你：要阳之力，还是阴之力？",
+      "options": [
+        {
+          "id": "A",
+          "label": "接受阴阳洗礼",
+          "description": "当前 1 张核心形态卡费用 -1。",
+          "effects": {
+            "discount_form": 1
+          }
+        },
+        {
+          "id": "B",
+          "label": "请求赐予查克拉",
+          "description": "每回合可多保留 1 点未用完查克拉。",
+          "effects": {
+            "retain_chakra_cap": 1
+          }
+        }
+      ]
+    }
+  ]
+}

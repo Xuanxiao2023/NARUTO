@@ -1,0 +1,453 @@
+{
+  "version": 1,
+  "run": {
+    "run_id": "f30a815b0311",
+    "seed": 126630731,
+    "route": "UCHIHA",
+    "difficulty": 0,
+    "chaos": false,
+    "act": 1,
+    "layer": 3,
+    "max_hp": 95,
+    "hp": 93,
+    "ryo": 0,
+    "base_chakra": 3,
+    "deck": [
+      {
+        "uid": "0bee5b3c55",
+        "card_id": "B01",
+        "upgraded": false
+      },
+      {
+        "uid": "2dd4c1db1b",
+        "card_id": "B01",
+        "upgraded": false
+      },
+      {
+        "uid": "598334d0ff",
+        "card_id": "B01",
+        "upgraded": false
+      },
+      {
+        "uid": "2b8b7daed9",
+        "card_id": "B02",
+        "upgraded": false
+      },
+      {
+        "uid": "ba7ed27d79",
+        "card_id": "B02",
+        "upgraded": false
+      },
+      {
+        "uid": "f4ad87be76",
+        "card_id": "B03",
+        "upgraded": false
+      },
+      {
+        "uid": "18de2096ac",
+        "card_id": "B03",
+        "upgraded": false
+      },
+      {
+        "uid": "27e4c9911c",
+        "card_id": "UC01",
+        "upgraded": false
+      },
+      {
+        "uid": "32dc67e144",
+        "card_id": "UC17",
+        "upgraded": false
+      },
+      {
+        "uid": "38f7145339",
+        "card_id": "B04",
+        "upgraded": false
+      },
+      {
+        "uid": "7aae120cb2",
+        "card_id": "UC01",
+        "upgraded": false
+      },
+      {
+        "uid": "6a05ea3d19",
+        "card_id": "B33",
+        "upgraded": false
+      }
+    ],
+    "relics": [],
+    "scrolls": [
+      "SC16"
+    ],
+    "lost_eyes": 0,
+    "layers": [
+      [
+        {
+          "id": "A1L1N1",
+          "layer": 0,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L1N2",
+          "layer": 0,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_04",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L2N1",
+          "layer": 1,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L2N2",
+          "layer": 1,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_03",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L2N3",
+          "layer": 1,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_01",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L3N1",
+          "layer": 2,
+          "act": 1,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L3N2",
+          "layer": 2,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_04",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L4N1",
+          "layer": 3,
+          "act": 1,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L4N2",
+          "layer": 3,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L4N3",
+          "layer": 3,
+          "act": 1,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L5N1",
+          "layer": 4,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L5N2",
+          "layer": 4,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_01",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L6N1",
+          "layer": 5,
+          "act": 1,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E1_03",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L6N2",
+          "layer": 5,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L6N3",
+          "layer": 5,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_03",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L7N1",
+          "layer": 6,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L7N2",
+          "layer": 6,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L8N1",
+          "layer": 7,
+          "act": 1,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E1_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L8N2",
+          "layer": 7,
+          "act": 1,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L9N1",
+          "layer": 8,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L9N2",
+          "layer": 8,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_03",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L9N3",
+          "layer": 8,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_04",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L10N1",
+          "layer": 9,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L10N2",
+          "layer": 9,
+          "act": 1,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L10N3",
+          "layer": 9,
+          "act": 1,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L11N1",
+          "layer": 10,
+          "act": 1,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L11N2",
+          "layer": 10,
+          "act": 1,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M1_04",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A1L11N3",
+          "layer": 10,
+          "act": 1,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E1_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A1L12N1",
+          "layer": 11,
+          "act": 1,
+          "kind": "BOSS",
+          "label": "章节宿命决战",
+          "enemy_id": "BOSS1_UC",
+          "data": {
+            "boss": true
+          }
+        }
+      ]
+    ],
+    "game_over": false,
+    "victory": false,
+    "true_final_done": false,
+    "endless": false,
+    "endless_floor": 1,
+    "train_used_acts": [],
+    "upgraded_ids": [],
+    "permanent_tag_damage": {},
+    "permanent_speed": 0,
+    "retain_chakra_cap": 0,
+    "form_cost_deltas": {},
+    "next_battle_mods": {},
+    "flags": {},
+    "log": [
+      "开始 UCHIHA 路线，难度 Lv.0，种子 126630731",
+      "进入 遭遇战 A1L1N1",
+      "战斗开始：M1_01",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UC01",
+      "进入 忍界奇遇 A1L2N1",
+      "事件结算：{\"add_random_rarity\": \"LEGENDARY\", \"max_hp\": -5}",
+      "进入 黑市 / 一乐拉面 A1L3N1",
+      "商店购买 水遁·水龙弹之术，花费 55 两",
+      "商店购买 秘卷·八卦回天，花费 70 两"
+    ]
+  }
+}

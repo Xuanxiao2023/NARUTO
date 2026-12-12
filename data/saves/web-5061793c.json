@@ -1,0 +1,786 @@
+{
+  "version": 1,
+  "run": {
+    "run_id": "5061793c13d4",
+    "seed": 861645149,
+    "route": "UZUMAKI",
+    "difficulty": 0,
+    "chaos": false,
+    "act": 4,
+    "layer": 11,
+    "max_hp": 110,
+    "hp": 83,
+    "ryo": 930,
+    "base_chakra": 6,
+    "deck": [
+      {
+        "uid": "9c09aaf31f",
+        "card_id": "B01",
+        "upgraded": false
+      },
+      {
+        "uid": "2a9ec99aab",
+        "card_id": "B02",
+        "upgraded": false
+      },
+      {
+        "uid": "98c857b5ec",
+        "card_id": "B02",
+        "upgraded": false
+      },
+      {
+        "uid": "7033efea09",
+        "card_id": "UZ01",
+        "upgraded": false
+      },
+      {
+        "uid": "fca6fb50e1",
+        "card_id": "UZ49",
+        "upgraded": false
+      },
+      {
+        "uid": "f93caa8580",
+        "card_id": "B04",
+        "upgraded": false
+      },
+      {
+        "uid": "2bb53f553d",
+        "card_id": "B27",
+        "upgraded": false
+      },
+      {
+        "uid": "4459fd3e33",
+        "card_id": "B20",
+        "upgraded": false
+      },
+      {
+        "uid": "222c04c46b",
+        "card_id": "UZ26",
+        "upgraded": false
+      },
+      {
+        "uid": "1c273b0c70",
+        "card_id": "UZ69",
+        "upgraded": false
+      },
+      {
+        "uid": "5455429874",
+        "card_id": "B15",
+        "upgraded": false
+      },
+      {
+        "uid": "49432c5b52",
+        "card_id": "B32",
+        "upgraded": false
+      },
+      {
+        "uid": "32707f4956",
+        "card_id": "B04",
+        "upgraded": false
+      },
+      {
+        "uid": "728d064cba",
+        "card_id": "UZ27",
+        "upgraded": false
+      },
+      {
+        "uid": "fb82348938",
+        "card_id": "UZ51",
+        "upgraded": false
+      },
+      {
+        "uid": "c41acd759b",
+        "card_id": "UZ68",
+        "upgraded": false
+      },
+      {
+        "uid": "744e69805d",
+        "card_id": "UZ39",
+        "upgraded": false
+      },
+      {
+        "uid": "04711808cd",
+        "card_id": "UZ76",
+        "upgraded": false
+      },
+      {
+        "uid": "fcf3000538",
+        "card_id": "UZ63",
+        "upgraded": false
+      },
+      {
+        "uid": "25b1becc59",
+        "card_id": "UZ53",
+        "upgraded": false
+      },
+      {
+        "uid": "445395929a",
+        "card_id": "UZ02",
+        "upgraded": false
+      },
+      {
+        "uid": "fb97a3d976",
+        "card_id": "UZ28",
+        "upgraded": false
+      },
+      {
+        "uid": "f0c6bbd729",
+        "card_id": "UZ50",
+        "upgraded": false
+      },
+      {
+        "uid": "76c5fc3fc0",
+        "card_id": "UZ74",
+        "upgraded": false
+      },
+      {
+        "uid": "f3317ae50a",
+        "card_id": "UZ66",
+        "upgraded": false
+      },
+      {
+        "uid": "1ef2e49e5f",
+        "card_id": "UZ22",
+        "upgraded": false
+      },
+      {
+        "uid": "c46df4ee67",
+        "card_id": "UZ28",
+        "upgraded": false
+      },
+      {
+        "uid": "bc92188347",
+        "card_id": "UZ56",
+        "upgraded": false
+      },
+      {
+        "uid": "a56746f079",
+        "card_id": "UZ63",
+        "upgraded": false
+      },
+      {
+        "uid": "4a63ebb232",
+        "card_id": "UZ48",
+        "upgraded": false
+      },
+      {
+        "uid": "7925bc51d7",
+        "card_id": "UZ50",
+        "upgraded": false
+      },
+      {
+        "uid": "2cc74d4a5a",
+        "card_id": "UZ79",
+        "upgraded": false
+      },
+      {
+        "uid": "984d3cfa59",
+        "card_id": "UZ29",
+        "upgraded": false
+      },
+      {
+        "uid": "ffd284d4ca",
+        "card_id": "UZ80",
+        "upgraded": false
+      },
+      {
+        "uid": "909e1b27cc",
+        "card_id": "UZ75",
+        "upgraded": false
+      },
+      {
+        "uid": "e0af3e56a6",
+        "card_id": "UZ22",
+        "upgraded": false
+      },
+      {
+        "uid": "d28b325f48",
+        "card_id": "UZ69",
+        "upgraded": false
+      }
+    ],
+    "relics": [
+      "R07",
+      "R01",
+      "R08",
+      "R17",
+      "R09",
+      "R06",
+      "R10",
+      "R19",
+      "R13",
+      "R05",
+      "R20",
+      "R14",
+      "R18",
+      "R04",
+      "R11",
+      "R02",
+      "R15",
+      "R16",
+      "R12"
+    ],
+    "scrolls": [
+      "SC11",
+      "SC07"
+    ],
+    "lost_eyes": 0,
+    "layers": [
+      [
+        {
+          "id": "A4L1N1",
+          "layer": 0,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_04",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L1N2",
+          "layer": 0,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_03",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L2N1",
+          "layer": 1,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L2N2",
+          "layer": 1,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_03",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L3N1",
+          "layer": 2,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L3N2",
+          "layer": 2,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L3N3",
+          "layer": 2,
+          "act": 4,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L4N1",
+          "layer": 3,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L4N2",
+          "layer": 3,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L5N1",
+          "layer": 4,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_04",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L5N2",
+          "layer": 4,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_04",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L5N3",
+          "layer": 4,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L6N1",
+          "layer": 5,
+          "act": 4,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L6N2",
+          "layer": 5,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L6N3",
+          "layer": 5,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L7N1",
+          "layer": 6,
+          "act": 4,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L7N2",
+          "layer": 6,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_03",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L8N1",
+          "layer": 7,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L8N2",
+          "layer": 7,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L8N3",
+          "layer": 7,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_03",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L9N1",
+          "layer": 8,
+          "act": 4,
+          "kind": "COMBAT",
+          "label": "遭遇战",
+          "enemy_id": "M4_01",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L9N2",
+          "layer": 8,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L9N3",
+          "layer": 8,
+          "act": 4,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L10N1",
+          "layer": 9,
+          "act": 4,
+          "kind": "EVENT",
+          "label": "忍界奇遇",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L10N2",
+          "layer": 9,
+          "act": 4,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L10N3",
+          "layer": 9,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L11N1",
+          "layer": 10,
+          "act": 4,
+          "kind": "REST",
+          "label": "休息营地",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L11N2",
+          "layer": 10,
+          "act": 4,
+          "kind": "ELITE",
+          "label": "强敌突袭",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        },
+        {
+          "id": "A4L11N3",
+          "layer": 10,
+          "act": 4,
+          "kind": "SHOP",
+          "label": "黑市 / 一乐拉面",
+          "enemy_id": "E4_02",
+          "data": {
+            "boss": false
+          }
+        }
+      ],
+      [
+        {
+          "id": "A4L12N1",
+          "layer": 11,
+          "act": 4,
+          "kind": "BOSS",
+          "label": "章节宿命决战",
+          "enemy_id": "BOSS4_ALL",
+          "data": {
+            "boss": true
+          }
+        }
+      ]
+    ],
+    "game_over": true,
+    "victory": true,
+    "true_final_done": false,
+    "endless": false,
+    "endless_floor": 1,
+    "train_used_acts": [],
+    "upgraded_ids": [],
+    "permanent_tag_damage": {
+      "TAIJUTSU": 4
+    },
+    "permanent_speed": 6,
+    "retain_chakra_cap": 1,
+    "form_cost_deltas": {},
+    "next_battle_mods": {},
+    "flags": {},
+    "log": [
+      "开始 UZUMAKI 路线，难度 Lv.0，种子 861645149",
+      "进入 遭遇战 A1L1N1",
+      "战斗开始：M1_01",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 B27",
+      "进入 强敌突袭 A1L2N2",
+      "战斗开始：E1_03",
+      "获得秘宝 替身木头(高级)",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 B20",
+      "进入 忍界奇遇 A1L3N1",
+      "事件结算：{\"retain_chakra_cap\": 1}",
+      "进入 休息营地 A1L4N1",
+      "移除 B03",
+      "进入 忍界奇遇 A1L5N1",
+      "事件结算：{\"heal_percent\": 20}",
+      "进入 黑市 / 一乐拉面 A1L6N1",
+      "商店购买 螺旋乱丸，花费 55 两",
+      "获得秘宝 木叶护额",
+      "商店购买 木叶护额，花费 120 两",
+      "读取存档：web-5061793c",
+      "进入 忍界奇遇 A1L7N3",
+      "事件结算：{\"add_random_rarity\": \"LEGENDARY\", \"max_hp\": -5}",
+      "进入 强敌突袭 A1L8N1",
+      "战斗开始：E1_01",
+      "获得秘宝 水门的特制苦无",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ69",
+      "进入 忍界奇遇 A1L9N2",
+      "赌输了：失去所有金币",
+      "事件结算：{\"gamble\": \"GYM\"}",
+      "进入 忍界奇遇 A1L10N1",
+      "事件结算：{\"tag_damage\": {\"TAIJUTSU\": 2}}",
+      "进入 休息营地 A1L11N1",
+      "露营回复 33 HP",
+      "进入 章节宿命决战 A1L12N1",
+      "战斗开始：BOSS1_UZ",
+      "获得秘宝 柱间细胞培养皿",
+      "战斗胜利，获得 100 两，三选一待领取",
+      "获得卡牌 B15",
+      "进入第 2 章，查克拉上限提升至 4",
+      "进入 遭遇战 A2L1N1",
+      "战斗开始：M2_01",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 B32",
+      "进入 强敌突袭 A2L2N2",
+      "战斗开始：E2_03",
+      "获得秘宝 影分身护腕",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 B04",
+      "进入 遭遇战 A2L3N1",
+      "战斗开始：M2_03",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ27",
+      "进入 遭遇战 A2L4N3",
+      "战斗开始：M2_03",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ51",
+      "进入 忍界奇遇 A2L5N2",
+      "事件结算：{\"tag_damage\": {\"TAIJUTSU\": 2}}",
+      "进入 黑市 / 一乐拉面 A2L6N1",
+      "商店购买 仙法·超大玉螺旋多连丸，花费 55 两",
+      "获得秘宝 雷遁护腕",
+      "商店购买 雷遁护腕，花费 120 两",
+      "进入 遭遇战 A2L7N1",
+      "战斗开始：M2_03",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ39",
+      "读取存档：web-5061793c",
+      "进入 强敌突袭 A2L8N1",
+      "战斗开始：E2_01",
+      "获得秘宝 漩涡红发发绳",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ76",
+      "进入 遭遇战 A2L9N1",
+      "战斗开始：M2_03",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ63",
+      "进入 忍界奇遇 A2L10N1",
+      "事件结算：{\"add_card_tag\": \"HIRAISHIN\", \"speed\": 3}",
+      "进入 休息营地 A2L11N1",
+      "移除 B03",
+      "进入 章节宿命决战 A2L12N1",
+      "战斗开始：BOSS2_UZ",
+      "获得秘宝 六道锡杖模型",
+      "战斗胜利，获得 100 两，三选一待领取",
+      "获得卡牌 UZ02",
+      "进入第 3 章，查克拉上限提升至 5",
+      "进入 遭遇战 A3L1N1",
+      "战斗开始：M3_04",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ28",
+      "进入 休息营地 A3L2N1",
+      "移除 B01",
+      "进入 遭遇战 A3L3N1",
+      "战斗开始：M3_04",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ50",
+      "进入 休息营地 A3L4N1",
+      "移除 B01",
+      "进入 忍界奇遇 A3L5N2",
+      "事件触发精英战（下一节点将直接进入精英战）",
+      "事件结算：{\"elite_encounter\": true, \"double_next_reward\": true}",
+      "战斗开始：E3_03",
+      "获得秘宝 三代火影的烟斗",
+      "获得秘宝 火遁卷轴残页",
+      "战斗胜利，获得 160 两，三选一待领取",
+      "获得卡牌 UZ74",
+      "进入 黑市 / 一乐拉面 A3L6N1",
+      "商店购买 仙法·蛙组手，花费 55 两",
+      "获得秘宝 火影斗笠",
+      "商店购买 火影斗笠，花费 120 两",
+      "商店购买 恢复 25% 最大 HP，花费 40 两",
+      "进入 忍界奇遇 A3L7N1",
+      "事件结算：{\"add_random_type\": \"TOOL\", \"add_count\": 2}",
+      "进入 强敌突袭 A3L8N1",
+      "战斗开始：E3_01",
+      "获得秘宝 晓组织红云袍",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ22",
+      "进入 遭遇战 A3L9N1",
+      "战斗开始：M3_03",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ28",
+      "进入 忍界奇遇 A3L10N1",
+      "事件结算：{\"gold\": 100, \"add_random_type\": \"SCROLL\"}",
+      "进入 休息营地 A3L11N1",
+      "移除 B18",
+      "进入 章节宿命决战 A3L12N1",
+      "战斗开始：BOSS3_UZ",
+      "获得秘宝 九尾查克拉碎片",
+      "战斗胜利，获得 100 两，三选一待领取",
+      "获得卡牌 UZ56",
+      "进入第 4 章，查克拉上限提升至 6",
+      "进入 遭遇战 A4L1N1",
+      "战斗开始：M4_04",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ63",
+      "进入 遭遇战 A4L2N1",
+      "战斗开始：M4_02",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ48",
+      "已存档：web-5061793c",
+      "进入 忍界奇遇 A4L3N3",
+      "事件结算：{\"add_card_tag\": \"HIRAISHIN\", \"speed\": 3}",
+      "进入 休息营地 A4L4N1",
+      "移除 B10",
+      "进入 遭遇战 A4L5N1",
+      "战斗开始：M4_04",
+      "战斗胜利，获得 25 两，三选一待领取",
+      "获得卡牌 UZ79",
+      "进入 黑市 / 一乐拉面 A4L6N1",
+      "商店购买 仙法·熔遁螺旋手里剑，花费 55 两",
+      "获得秘宝 磨刀石苦无",
+      "商店购买 磨刀石苦无，花费 120 两",
+      "进入 忍界奇遇 A4L7N1",
+      "事件结算：{\"heal_flat\": 15, \"remove_curse\": true}",
+      "进入 强敌突袭 A4L8N1",
+      "战斗开始：E4_02",
+      "获得秘宝 宇智波折扇吊坠",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ80",
+      "已存档：web-5061793c",
+      "进入 强敌突袭 A4L9N2",
+      "战斗开始：E4_02",
+      "获得秘宝 一乐拉面VIP卡",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ75",
+      "进入 强敌突袭 A4L10N3",
+      "战斗开始：E4_02",
+      "获得秘宝 通灵兽契约卷轴",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ22",
+      "进入 强敌突袭 A4L11N2",
+      "战斗开始：E4_02",
+      "获得秘宝 秘卷双持忍囊",
+      "战斗胜利，获得 80 两，三选一待领取",
+      "获得卡牌 UZ69",
+      "进入 章节宿命决战 A4L12N1",
+      "战斗开始：BOSS4_ALL",
+      "获得秘宝 止水的万花筒眼药水",
+      "战斗胜利，获得 100 两，三选一待领取",
+      "通关！六道混血模式已解锁",
+      "已存档：victory-5061793c"
+    ]
+  }
+}

@@ -1,0 +1,152 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "$id": "https://naruto.local/schemas/cards.schema.json",
+  "title": "Naruto Battle Card Database",
+  "type": "object",
+  "required": ["schema_version", "cards"],
+  "properties": {
+    "schema_version": { "const": 1 },
+    "cards": {
+      "type": "array",
+      "minItems": 232,
+      "maxItems": 232,
+      "items": { "$ref": "#/definitions/card" }
+    }
+  },
+  "additionalProperties": false,
+  "definitions": {
+    "condition": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string", "minLength": 1 },
+        "key": { "type": "string" },
+        "min": { "type": "integer" },
+        "value": { "type": "integer" },
+        "negate": { "type": "boolean" }
+      },
+      "additionalProperties": false
+    },
+    "effect": {
+      "type": "object",
+      "required": ["action"],
+      "properties": {
+        "action": {
+          "type": "string",
+          "enum": [
+            "DEAL_DAMAGE", "DAMAGE_SELF", "LOSE_HP", "SET_HP", "HEAL", "HEAL_PERCENT",
+            "GAIN_BLOCK", "GAIN_BLOCK_PERCENT", "GAIN_MAX_HP", "GAIN_CHAKRA",
+            "GAIN_MAX_CHAKRA", "LOSE_CHAKRA", "DRAW", "DISCARD", "ADD_STATUS",
+            "REMOVE_STATUS", "REMOVE_NEGATIVE", "CLEAR_CONTROL", "CONSUME_STATUS",
+            "AMPLIFY_STATUS", "DISPEL", "LOSE_BLOCK", "SUMMON_CLONE", "RAISE_CLONE_CAP",
+            "CONSUME_CLONES", "REMOVE_CLONES", "GAIN_NATURE", "GAIN_BIJUU",
+            "ADD_BLINDNESS", "CLEAR_BLINDNESS", "ENABLE_ETERNAL_MANGEKYO", "SET_IZANAGI",
+            "ADD_CARD", "RETURN_FROM_DISCARD", "COPY_LAST_CARD", "ZERO_COST_NEXT",
+            "SET_FLAG", "SUMMON", "DETONATE_STATUS", "ADD_LOST_EYE", "CLEAR_LOST_EYES",
+            "COPY_LAST_ENEMY_SKILL", "SEARCH_DECK", "ADD_CURSE", "NO_OP"
+          ]
+        },
+        "target": { "type": "string" },
+        "key": { "type": "string" },
+        "status": { "type": "string" },
+        "card_id": { "type": "string" },
+        "flag": { "type": "string" },
+        "value": { "type": "integer" },
+        "amount": { "type": "integer" },
+        "hits": { "type": "integer", "minimum": 0 },
+        "stacks": { "type": "integer" },
+        "duration": { "type": "integer", "minimum": 0 },
+        "per_unit": { "type": "integer" },
+        "max_units": { "type": "integer", "minimum": 0 },
+        "status_value": { "type": "integer" },
+        "chakra": { "type": "integer" },
+        "heal": { "type": "integer" },
+        "cost_override": { "type": "integer" },
+        "scale": { "type": "string" },
+        "scale_key": { "type": "string" },
+        "hits_scale": { "type": "string" },
+        "multiplier": { "type": "number" },
+        "ignore_block": { "type": "boolean" },
+        "guaranteed_hit": { "type": "boolean" },
+        "true_damage": { "type": "boolean" },
+        "ignore_immunity": { "type": "boolean" },
+        "consume_scale": { "type": "boolean" },
+        "bypass_clones": { "type": "boolean" },
+        "debuff": { "type": "boolean" },
+        "exhaust": { "type": "boolean" },
+        "temporary": { "type": "boolean" },
+        "cost_delta": { "type": "integer" },
+        "conditions": { "type": "array", "items": { "$ref": "#/definitions/condition" } }
+      },
+      "additionalProperties": false
+    },
+    "cost_rule": {
+      "type": "object",
+      "required": ["type"],
+      "properties": {
+        "type": { "type": "string" },
+        "key": { "type": "string" },
+        "min": { "type": "integer" },
+        "delta": { "type": "integer" },
+        "override": { "type": "integer" },
+        "override_cost": { "type": "integer" },
+        "consume_clone": { "type": "boolean" },
+        "consume_status": { "type": "string" },
+        "consume_stacks": { "type": "integer", "minimum": 1 }
+      },
+      "additionalProperties": true
+    },
+    "summon": {
+      "type": "object",
+      "required": ["duration"],
+      "properties": {
+        "duration": { "type": "integer", "minimum": 1 },
+        "hp": { "type": "integer", "minimum": 0 },
+        "intercept": { "type": "integer", "minimum": 0 },
+        "on_summon": { "type": "array", "items": { "$ref": "#/definitions/effect" } },
+        "on_turn_end": { "type": "array", "items": { "$ref": "#/definitions/effect" } }
+      },
+      "additionalProperties": false
+    },
+    "upgrade": {
+      "type": "object",
+      "required": ["name", "effects"],
+      "properties": {
+        "name": { "type": "string" },
+        "effects": { "type": "array", "items": { "$ref": "#/definitions/effect" } }
+      },
+      "additionalProperties": false
+    },
+    "card": {
+      "type": "object",
+      "required": ["id", "name", "clan", "cost", "type", "element", "tags", "effects"],
+      "properties": {
+        "id": { "type": "string", "pattern": "^[A-Z]{2}[0-9]{2}$" },
+        "name": { "type": "string", "minLength": 1 },
+        "description": { "type": "string" },
+        "keywords": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "clan": { "enum": ["BASE", "UZUMAKI", "UCHIHA", "SUMMON", "SCROLL"] },
+        "cost": { "type": "integer", "minimum": 0 },
+        "type": {
+          "enum": ["TAIJUTSU", "NINJUTSU", "GENJUTSU", "TOOL", "FORM", "SUMMON", "SCROLL"]
+        },
+        "element": {
+          "enum": ["NONE", "FIRE", "WIND", "LIGHTNING", "EARTH", "WATER", "YIN", "YANG",
+                   "NATURE", "BIJUU", "SPACE_TIME", "SIX_PATHS", "GRAVITY", "REPULSION"]
+        },
+        "tags": { "type": "array", "items": { "type": "string" }, "uniqueItems": true },
+        "unlock_tier": { "type": "integer", "minimum": 1, "maximum": 4 },
+        "exhaust": { "type": "boolean" },
+        "cooldown": { "type": "integer", "minimum": 0 },
+        "require_any": { "type": "boolean" },
+        "requirements": { "type": "array", "items": { "$ref": "#/definitions/condition" } },
+        "cost_rules": { "type": "array", "items": { "$ref": "#/definitions/cost_rule" } },
+        "effects": { "type": "array", "items": { "$ref": "#/definitions/effect" } },
+        "on_draw": { "type": "array", "items": { "$ref": "#/definitions/effect" } },
+        "summon": { "$ref": "#/definitions/summon" },
+        "upgrade": { "$ref": "#/definitions/upgrade" }
+      },
+      "additionalProperties": false
+    }
+  }
+}

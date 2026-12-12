@@ -1,0 +1,21 @@
+{
+  "name": "naruto-roguelike-cli",
+  "version": "0.3.0",
+  "private": true,
+  "description": "Local web client for the NARUTO roguelike card battle engine",
+  "main": "server.js",
+  "engines": {
+    "node": ">=18"
+  },
+  "scripts": {
+    "start": "node server.js",
+    "tui": "node index.js",
+    "test": "node smoke_test.js",
+    "test:web": "node web_smoke_test.js",
+    "test:tui": "node tui_render_test.js"
+  },
+  "dependencies": {
+    "chalk": "4.1.2",
+    "neo-blessed": "^0.2.0"
+  }
+}

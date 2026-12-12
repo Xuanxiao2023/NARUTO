@@ -1,0 +1,8321 @@
+{
+  "schema_version": 1,
+  "cards": [
+    {
+      "id": "B01",
+      "name": "苦无突刺",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "MELEE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        }
+      ],
+      "description": "【体术】造成 6 点近战伤害。",
+      "upgrade": {
+        "name": "苦无突刺+",
+        "effects": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 9
+          }
+        ]
+      },
+      "keywords": [
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "B02",
+      "name": "手里剑投掷",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "RANGED",
+        "MULTI_HIT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 3,
+          "hits": 2
+        }
+      ],
+      "description": "【忍具】造成 3 点远程伤害，连续攻击 2 次。",
+      "keywords": []
+    },
+    {
+      "id": "B03",
+      "name": "替身术",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "DEFENSE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 7,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "GUARD",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false
+        }
+      ],
+      "description": "【忍术】获得 7 点护甲（替身值）；下次受击若未破甲，免疫该次攻击附带的负面状态。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "B04",
+      "name": "查克拉提炼",
+      "clan": "BASE",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "RESOURCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SET_FLAG",
+          "flag": "NEXT_CHAKRA",
+          "value": 1
+        },
+        {
+          "action": "DRAW",
+          "value": 1,
+          "conditions": [
+            {
+              "type": "ATTACKS_PLAYED_THIS_TURN",
+              "key": "",
+              "min": 1,
+              "negate": true
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·0费】下回合额外获得 1 点查克拉；若本回合未打出任何攻击牌，立即抽 1 张牌。",
+      "keywords": []
+    },
+    {
+      "id": "B05",
+      "name": "起爆符",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "FIRE",
+      "tags": [
+        "TRAP",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "TRAP_EXPLOSIVE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 10
+        }
+      ],
+      "description": "【忍具·陷阱】埋设陷阱：敌方下次攻击你时，立即受到 10 点伤害并获得 2 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "B06",
+      "name": "千本投掷",
+      "clan": "BASE",
+      "cost": 0,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "RANGED",
+        "PIERCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 3,
+          "ignore_block": true
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【忍具·0费】造成 3 点穿透伤害（无视护甲）；若目标身上有负面状态，抽 1 张牌。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "B07",
+      "name": "烟雾弹",
+      "clan": "BASE",
+      "cost": 0,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "BLIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ACCURACY",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true,
+          "status_value": -40
+        }
+      ],
+      "description": "【忍具·0费·消耗】使敌方本回合[致盲]，命中率下降 40%。",
+      "exhaust": true,
+      "keywords": [
+        "BLIND_ACC"
+      ]
+    },
+    {
+      "id": "B08",
+      "name": "闪光弹",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "CONTROL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CHARGE",
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍具·消耗】使敌方本回合全伤害降低 35%，并强行清空其蓄力状态。",
+      "exhaust": true,
+      "keywords": [
+        "WEAK"
+      ]
+    },
+    {
+      "id": "B09",
+      "name": "兵粮丸",
+      "clan": "BASE",
+      "cost": 0,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "RESOURCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "HEAL",
+          "value": 6,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍具·0费·消耗】立即回复 2 点查克拉，并恢复 6 点 HP。",
+      "exhaust": true,
+      "keywords": []
+    },
+    {
+      "id": "B10",
+      "name": "特效止血药",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "HEAL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "HEAL",
+          "value": 12,
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "BLEED",
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍具·消耗】恢复 12 点 HP，并清除自身所有[撕裂/流血]状态。",
+      "exhaust": true,
+      "keywords": [
+        "TEAR"
+      ]
+    },
+    {
+      "id": "B11",
+      "name": "风魔手里剑",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "RANGED"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 8,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍具】造成 14 点伤害，并额外击碎目标最多 8 点护甲。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "B12",
+      "name": "铁蒺藜阵",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "TRAP"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "TRAP_CALTROPS",
+          "stacks": 1,
+          "duration": 2,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        }
+      ],
+      "description": "【忍具·陷阱】持续 2 回合：敌方每次使用近战[体术]攻击你时，受到 5 点反伤且速度 -3。",
+      "keywords": [
+        "SPEED"
+      ]
+    },
+    {
+      "id": "B13",
+      "name": "瞬身之术",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "MOBILITY"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 5,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 10
+        }
+      ],
+      "description": "【忍术】获得 5 点护甲，本回合速度 +10，并抽 1 张牌。",
+      "keywords": [
+        "BLOCK",
+        "SPEED"
+      ]
+    },
+    {
+      "id": "B14",
+      "name": "分身术(基础幻影)",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "NONE",
+      "tags": [
+        "DODGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "PHANTOM_EVASION",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 25
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PHANTOM_DRAW",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【幻术·非影分身】制造无实体幻影，本回合获得 25% [幻影闪避]率；若成功闪避抽 1 张牌（不攻击、不挡刀、不计入影分身数量）。",
+      "keywords": [
+        "PHANTOM_EVASION"
+      ]
+    },
+    {
+      "id": "B15",
+      "name": "幻术·解",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "PURGE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "REMOVE_NEGATIVE",
+          "target": "SELF"
+        },
+        {
+          "action": "CLEAR_CONTROL",
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【幻术】清除自身所有[幻术/混乱]与[虚弱]状态，并抽 1 张牌。",
+      "keywords": [
+        "GENJUTSU_CONFUSE",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "B16",
+      "name": "隐身术",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "STEALTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "STEALTH",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NEXT_ATTACK_MULT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        }
+      ],
+      "description": "【忍术·消耗】进入[隐匿]状态 1 回合（敌方单体攻击极易打空），下回合你的首张攻击牌伤害 +50%。",
+      "exhaust": true,
+      "keywords": [
+        "STEALTH"
+      ]
+    },
+    {
+      "id": "B17",
+      "name": "影手里剑之术",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "RANGED"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 9
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 9,
+          "conditions": [
+            {
+              "type": "PLAYED_TYPE_THIS_TURN",
+              "key": "TOOL",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍具】造成 9 点伤害；若本回合已打出过其他[忍具]牌，伤害翻倍（18 点）。",
+      "keywords": []
+    },
+    {
+      "id": "B18",
+      "name": "操具·天锁",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "DRAW"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SEARCH_DECK",
+          "key": "TOOL",
+          "amount": 2,
+          "value": -1
+        }
+      ],
+      "description": "【忍具】从抽牌堆检索最多 2 张[忍具]牌加入手牌，并使它们本回合费用 -1。",
+      "keywords": []
+    },
+    {
+      "id": "B19",
+      "name": "爬树踩水修行",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "FORM",
+      "element": "NONE",
+      "tags": [
+        "PERMANENT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "TAIJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 2
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NINJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 2
+        }
+      ],
+      "description": "【永久形态】本场战斗中，你的所有[忍术]与[体术]卡牌基础威力 +2。",
+      "keywords": []
+    },
+    {
+      "id": "B20",
+      "name": "集中冥想",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "DRAW"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DRAW",
+          "value": 2
+        },
+        {
+          "action": "DISCARD",
+          "value": 1,
+          "flag": "PREFER_CURSE"
+        },
+        {
+          "action": "HEAL",
+          "value": 5,
+          "target": "SELF",
+          "conditions": [
+            {
+              "type": "DISCARDED_CURSE",
+              "key": "",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术】抽 2 张牌，随后手动或随机弃 1 张牌；若弃掉的是负面状态/诅咒牌，恢复 5 点 HP。",
+      "keywords": []
+    },
+    {
+      "id": "B21",
+      "name": "火遁·小火球",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "BURN",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 3,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 6 点伤害，施加 3 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "B22",
+      "name": "火遁·灰积烧",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "BURST",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10
+        },
+        {
+          "action": "DETONATE_STATUS",
+          "key": "BURN",
+          "per_unit": 2,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·火】造成 10 点伤害；若敌方已有[灼烧]，立即引爆并额外造成 灼烧层数 × 2 点伤害。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "B23",
+      "name": "风遁·大突破",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "PIERCE",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 10,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·风】造成 8 点伤害，破坏敌方 10 点护甲，并使敌方速度 -4。",
+      "keywords": [
+        "BLOCK",
+        "SPEED"
+      ]
+    },
+    {
+      "id": "B24",
+      "name": "风遁·烈风掌",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "COMBO",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 7
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6,
+          "conditions": [
+            {
+              "type": "PLAYED_TYPE_THIS_TURN",
+              "key": "TOOL",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·风】造成 7 点伤害；若本回合已打出过[忍具]牌，本次伤害额外 +6。",
+      "keywords": []
+    },
+    {
+      "id": "B25",
+      "name": "雷遁·地走",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "CONTROL",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 7
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·雷】造成 7 点伤害，施加 1 层[麻痹]（25%概率行动失败）。",
+      "keywords": [
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "B26",
+      "name": "雷遁·雷球",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "MULTI_HIT",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 5,
+          "hits": 3
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·雷】造成 5 点伤害 × 3 次，最后 1 击命中时必定施加 1 层[麻痹]。",
+      "keywords": [
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "B27",
+      "name": "土遁·土流壁",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "EARTH",
+      "tags": [
+        "DEFENSE",
+        "EARTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 16,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_RETENTION",
+          "stacks": 1,
+          "duration": 2,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        }
+      ],
+      "description": "【忍术·土】获得 16 点护甲；回合结束时保留未消耗护甲的一半至下回合。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "B28",
+      "name": "土遁·心中斩首之术",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "EARTH",
+      "tags": [
+        "CONTROL",
+        "EARTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·土】造成 6 点伤害，使目标[定身] 1 回合（速度 -15 且无法闪避）。",
+      "keywords": [
+        "SPEED",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "B29",
+      "name": "土遁·土隆枪",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "EARTH",
+      "tags": [
+        "PIERCE",
+        "EARTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14,
+          "ignore_block": true
+        }
+      ],
+      "description": "【忍术·土】造成 14 点伤害；若你当前护甲 ≥ 10，此伤害完全无视敌方护甲。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "B30",
+      "name": "水遁·水乱波",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "PURGE",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "BURN",
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·水】造成 8 点伤害，并清除自身身上的[灼烧]状态。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "B31",
+      "name": "水遁·雾隐之术",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "FIELD",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "MIST",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        }
+      ],
+      "description": "【忍术·水】持续 3 回合：降低双方普通远程与无感知攻击命中率 30%，自身速度 +5。",
+      "keywords": [
+        "SPEED"
+      ]
+    },
+    {
+      "id": "B32",
+      "name": "水遁·水牢之术",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "CONTROL",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·水】造成 8 点伤害，并[禁锢]目标 1 回合（使其本回合伤害降低 50%）。",
+      "keywords": [
+        "ROOT",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "B33",
+      "name": "水遁·水龙弹之术",
+      "clan": "BASE",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "HIGH_DAMAGE",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 26
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·水】造成 26 点高额伤害，并使目标[虚弱] 2 回合（伤害 -25%）。",
+      "keywords": [
+        "WEAK"
+      ]
+    },
+    {
+      "id": "B34",
+      "name": "木叶旋风",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "MELEE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "DRAW",
+          "value": 1,
+          "conditions": [
+            {
+              "type": "TARGET_STUNNED_OR_ROOTED",
+              "key": "",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【体术】造成 8 点伤害；若目标处于[定身]或[麻痹]状态，抽 1 张牌。",
+      "keywords": [
+        "TAI_ATK",
+        "PARALYZE",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "B35",
+      "name": "影舞叶",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "STARTER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 5
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "TAIJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        }
+      ],
+      "description": "【体术】造成 5 点伤害，使你本回合打出的下一张[体术]牌伤害 +6。",
+      "keywords": [
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "B36",
+      "name": "表莲华",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "HIGH_DAMAGE",
+        "COUNTER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 22
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DAMAGE_SELF",
+          "value": 4,
+          "target": "SELF"
+        }
+      ],
+      "description": "【体术·消耗】造成 22 点高额体术伤害并使目标[眩晕] 1 回合，但自身受到 4 点反伤。",
+      "keywords": [
+        "TAI_ATK",
+        "STUN"
+      ]
+    },
+    {
+      "id": "B37",
+      "name": "八门遁甲·开门",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "FORM",
+      "element": "NONE",
+      "tags": [
+        "FORBIDDEN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "TAIJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 4
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SELF_DAMAGE_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 3
+        }
+      ],
+      "description": "【形态】每回合体术伤害 +4、速度 +6；代价是每回合结束失去 3 点 HP。",
+      "keywords": [
+        "SPEED"
+      ]
+    },
+    {
+      "id": "B38",
+      "name": "里莲华",
+      "clan": "BASE",
+      "cost": 3,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "FINISHER",
+        "EXHAUST"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 38
+        },
+        {
+          "action": "DAMAGE_SELF",
+          "value": 10,
+          "target": "SELF"
+        }
+      ],
+      "description": "【体术·消耗】需处于[开门]状态或自身 HP < 50%：造成 38 点毁灭体术伤害，自身失去 10 点 HP，下回合抽牌 -1。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "SELF_HP_BELOW_HALF_OR_OPEN_GATE",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "B39",
+      "name": "医疗忍术·掌仙术",
+      "clan": "BASE",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "HEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "HEAL",
+          "value": 16,
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_NEGATIVE",
+          "target": "SELF",
+          "amount": 1
+        }
+      ],
+      "description": "【忍术·阳】恢复 16 点 HP，并解除自身 1 个随机负面状态。",
+      "keywords": []
+    },
+    {
+      "id": "B40",
+      "name": "查克拉手术刀",
+      "clan": "BASE",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "PIERCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLEED",
+          "stacks": 2,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【体术】造成 8 点无视护甲的真实伤害，并施加 2 层[撕裂]。",
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK",
+        "TEAR"
+      ]
+    },
+    {
+      "id": "UZ01",
+      "name": "影分身之术",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SUMMON_CLONE",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_CARD",
+          "card_id": "B01",
+          "cost_override": 0,
+          "temporary": true,
+          "exhaust": true
+        }
+      ],
+      "description": "【忍术】召唤 1 个[影分身]（实体），并向手牌加入 1 张 0 费消耗版[苦无突刺]。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ02",
+      "name": "多重影分身之术",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SUMMON_CLONE",
+          "value": 3,
+          "target": "SELF"
+        },
+        {
+          "action": "RAISE_CLONE_CAP",
+          "value": 3,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 2
+        }
+      ],
+      "description": "【忍术】本场影分身上限临时 +3，立即召唤 3 个[影分身]并抽 2 张牌。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ03",
+      "name": "分身大爆破",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "CLONE",
+        "BURST",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "ignore_block": true,
+          "scale": "CLONES",
+          "per_unit": 11,
+          "consume_scale": true
+        }
+      ],
+      "description": "【忍术·火】引爆并消耗场上所有[影分身]，每个分身造成 11 点穿透部分护甲的爆炸伤害。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ04",
+      "name": "漩涡鸣人连弹",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "MULTI_HIT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 5,
+          "hits_scale": "CLONES"
+        }
+      ],
+      "description": "【体术】造成 5 × (1 + 当前影分身数) 点伤害（至少造成 2 段攻击）。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UZ05",
+      "name": "鸣人二千连弹",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "FINISHER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "scale": "CLONES",
+          "per_unit": 8
+        }
+      ],
+      "description": "【体术】需场上存在 ≥ 3 个[影分身]：造成 8 × 影分身数 点高额伤害（不消耗分身）。",
+      "requirements": [
+        {
+          "type": "CLONES_AT_LEAST",
+          "key": "",
+          "min": 3
+        }
+      ],
+      "keywords": [
+        "SHADOW_CLONE",
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UZ06",
+      "name": "分身佯攻",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 3
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "EXTRA_CLONE_ATTACK",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【体术·0费】造成 3 点伤害；若场上有[影分身]，立即触发一次额外的影分身齐射攻击。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UZ07",
+      "name": "分身伪装替身",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "DEFENSE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 6,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CLONE_DEFENSE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术】获得 6 点护甲；若本回合内敌方击破你的护甲并摧毁了 1 个影分身，立即为你回复 2 点查克拉。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ08",
+      "name": "查克拉回流·分身解除",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "RESOURCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_CLONES",
+          "value": 2,
+          "target": "SELF",
+          "chakra": 1,
+          "heal": 4
+        }
+      ],
+      "description": "【忍术·0费】主动解除最多 2 个[影分身]，每解除 1 个回复 1 点查克拉与 4 点 HP。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ09",
+      "name": "四面八方手里剑",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "RANGED"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 4,
+          "hits": 2,
+          "hits_scale": "CLONES"
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 5,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍具】造成 4 点伤害 × (2 + 当前影分身数) 次，并附加 1 层[破甲]。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "ARMOR_BREAK"
+      ]
+    },
+    {
+      "id": "UZ10",
+      "name": "坚盾影分身",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE",
+        "DEFENSE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SUMMON_CLONE",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_BLOCK",
+          "value": 8,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "COUNTER_DAMAGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        }
+      ],
+      "description": "【忍术】召唤 1 个[影分身]并获得 8 点护甲；每当影分身替你挡下伤害时，对敌人反弹 6 点伤害。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ11",
+      "name": "分身投掷连携",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_CLONES",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【体术】消耗 1 个[影分身]，造成 12 点伤害并使敌方[失衡]（下回合伤害 -20%）。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "TAI_ATK",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UZ12",
+      "name": "色诱之术",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "CONTROL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术·消耗】对人类/常规角色极度有效：使其跳过下回合主要攻击，并附加 2 层[虚弱]。",
+      "exhaust": true,
+      "keywords": [
+        "STUN",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UZ13",
+      "name": "逆后宫之术",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "GENJUTSU",
+      "element": "NONE",
+      "tags": [
+        "EXHAUST",
+        "CONTROL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术·消耗】对包括神明级 Boss 在内的所有敌人有效！强制目标下回合[眩晕] 1 回合。",
+      "exhaust": true,
+      "keywords": [
+        "STUN"
+      ]
+    },
+    {
+      "id": "UZ14",
+      "name": "意外性 No.1",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "SURPRISE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ZERO_COST_NEXT"
+        }
+      ],
+      "description": "【忍术】本回合你打出的下一张牌费用变为 0，且该牌无视闪避必定命中。",
+      "keywords": []
+    },
+    {
+      "id": "UZ15",
+      "name": "影分身·修行加速",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "FORM",
+      "element": "NONE",
+      "tags": [
+        "PERMANENT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SUMMON_CLONE",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SHADOW_TRAINING",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【形态】召唤 1 个[影分身]；之后每回合首次召唤影分身时，额外抽 1 张牌。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ16",
+      "name": "水球拍破修行",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "CHARGE",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "NINJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        },
+        {
+          "action": "DRAW",
+          "value": 1,
+          "conditions": [
+            {
+              "type": "CLONES_AT_LEAST",
+              "key": "",
+              "min": 1
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·0费】本回合下一张[螺旋丸]类卡牌伤害 +6；若场上有影分身，额外抽 1 张牌。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ17",
+      "name": "橡胶球集中爆发",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CHARGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NEXT_RASENGAN_BREAK",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术】造成 6 点伤害，使本回合下一张[螺旋丸]类卡牌获得“击碎全部护甲”效果。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ18",
+      "name": "螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CORE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 18
+        }
+      ],
+      "description": "【忍术】造成 18 点高额伤害；若场上有[影分身]，自动消耗 1 个分身使本牌费用变为 1。",
+      "cost_rules": [
+        {
+          "type": "CLONES_AT_LEAST",
+          "key": "",
+          "min": 1,
+          "delta": -1,
+          "consume_clone": true
+        }
+      ],
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ19",
+      "name": "大玉螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "HIGH_DAMAGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 32
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 999,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "VULNERABLE",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术】造成 32 点巨额伤害，并直接击碎目标所有护甲与附加 2 层[破防]。",
+      "keywords": [
+        "BLOCK",
+        "VULNERABLE"
+      ]
+    },
+    {
+      "id": "UZ20",
+      "name": "超大玉螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "FINISHER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 48
+        }
+      ],
+      "description": "【忍术】造成 48 点毁灭伤害（处于[仙人模式]时本牌费用 -1）。",
+      "cost_rules": [
+        {
+          "type": "SELF_HAS_STATUS",
+          "key": "SAGE_MODE",
+          "min": 1,
+          "delta": -1
+        }
+      ],
+      "keywords": [
+        "NATURE_ENERGY"
+      ]
+    },
+    {
+      "id": "UZ21",
+      "name": "风遁·螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "BLEED",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 22
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLEED",
+          "stacks": 2,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·风】造成 22 点伤害，附加 2 层[撕裂]。",
+      "keywords": [
+        "TEAR"
+      ]
+    },
+    {
+      "id": "UZ22",
+      "name": "风遁·螺旋手里剑",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "PIERCE",
+        "COUNTER",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 38,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLEED",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DAMAGE_SELF",
+          "value": 6,
+          "target": "SELF",
+          "conditions": [
+            {
+              "type": "SELF_HAS_STATUS",
+              "key": "SAGE_MODE",
+              "min": 0,
+              "negate": true
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·风】造成 38 点完全无视护甲的伤害，并施加 4 层[撕裂]；自身受 6 点反伤（[仙人模式]下免除反伤）。",
+      "keywords": [
+        "BLOCK",
+        "NATURE_ENERGY",
+        "TEAR"
+      ]
+    },
+    {
+      "id": "UZ23",
+      "name": "迷你螺旋手里剑",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "FLEX",
+        "PIERCE",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLEED",
+          "stacks": 2,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·风】需处于[仙人/KCM模式]或消耗 1 个影分身：造成 16 点穿甲伤害并加 2 层[撕裂]。",
+      "requirements": [
+        {
+          "type": "SAGE_MODE",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "KCM_MODE",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "CLONES_AT_LEAST",
+          "key": "",
+          "min": 1
+        }
+      ],
+      "require_any": true,
+      "cost_rules": [
+        {
+          "type": "CLONES_AT_LEAST",
+          "key": "",
+          "min": 1,
+          "delta": 0,
+          "consume_clone": true
+        }
+      ],
+      "keywords": [
+        "SHADOW_CLONE",
+        "BIJUU_GAUGE",
+        "TEAR"
+      ]
+    },
+    {
+      "id": "UZ24",
+      "name": "行星螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "MULTI_HIT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10,
+          "hits": 4
+        }
+      ],
+      "description": "【忍术】造成 10 点伤害 × 4 次（每段均享受忍术强度加成）。",
+      "keywords": []
+    },
+    {
+      "id": "UZ25",
+      "name": "螺旋吸丸",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CONTROL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "DODGE",
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术】造成 16 点伤害，消除目标身上的闪避状态并使其下回合速度 -10。",
+      "keywords": [
+        "SPEED",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "UZ26",
+      "name": "螺旋乱丸",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CLONE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "scale": "CLONES",
+          "per_unit": 12,
+          "consume_scale": true,
+          "max_units": 3
+        }
+      ],
+      "description": "【忍术】消耗场上至多 3 个[影分身]，每消耗 1 个造成 12 点忍术伤害。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UZ27",
+      "name": "风遁·蛤蟆铁炮",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "WIND",
+      "tags": [
+        "COMBO",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16,
+          "conditions": [
+            {
+              "type": "SUMMON_ACTIVE_TAG",
+              "key": "TOAD",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·风】造成 16 点伤害；若场上通灵兽为[蛤蟆]系，伤害翻倍（32点）并打断蓄力。",
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "UZ28",
+      "name": "太极螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "RESONANCE",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 28
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 17,
+          "conditions": [
+            {
+              "type": "PLAYED_TAG_THIS_TURN",
+              "key": "HIRAISHIN",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·阳】造成 28 点伤害；若本回合已打出过[飞雷神]卡牌，伤害提升至 45 点。",
+      "keywords": []
+    },
+    {
+      "id": "UZ29",
+      "name": "仙法·熔遁螺旋手里剑",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "BIJUU",
+        "PIERCE",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 45,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 8,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "VULNERABLE",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 45 点无视防御伤害，施加 8 层[灼烧]与 2 层[破防]。",
+      "keywords": [
+        "BIJUU_GAUGE",
+        "BURN",
+        "VULNERABLE"
+      ]
+    },
+    {
+      "id": "UZ30",
+      "name": "仙法·磁遁螺旋丸",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "EARTH",
+      "tags": [
+        "BIJUU",
+        "SEAL",
+        "EARTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 28
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·土】造成 28 点伤害，施加 2 回合[封印]与[定身]。",
+      "keywords": [
+        "BIJUU_GAUGE",
+        "ROOT",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ31",
+      "name": "漩涡生命体魄",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "FORM",
+      "element": "YANG",
+      "tags": [
+        "BLOODLINE",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_MAX_HP",
+          "value": 15,
+          "target": "SELF"
+        }
+      ],
+      "description": "【形态·阳】本场最大 HP 永久 +15 并立即回复 15 HP；自身受到[封印]持续时间减半。",
+      "keywords": [
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ32",
+      "name": "金刚封锁",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "BLOODLINE",
+        "SEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·阳】造成 14 点伤害，剥夺敌方所有增益 Buff，并施加 2 层[封印]（禁止大招）。",
+      "keywords": [
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ33",
+      "name": "金刚封锁·千链牢笼",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "BLOODLINE",
+        "CONTROL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 22
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·阳】造成 22 点伤害，[定身]并[封印]目标 2 回合，可强行打断 Boss 蓄力技。",
+      "keywords": [
+        "ROOT",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ34",
+      "name": "八卦封印",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "SEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "LOST_SANITY",
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·阳】清除自身的[失去理智]暴走惩罚并稳定尾兽查克拉；同时使敌方伤害降低 30%（2 回合）。",
+      "keywords": [
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UZ35",
+      "name": "四象封印",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "SEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 14,
+          "target": "SELF"
+        },
+        {
+          "action": "DISCARD",
+          "value": 1,
+          "flag": "PREFER_CURSE"
+        }
+      ],
+      "description": "【忍术·阳】获得 14 点护甲，并将手牌中 1 张负面状态/诅咒牌直接封印销毁。",
+      "keywords": [
+        "BLOCK",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ36",
+      "name": "五行解印",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "PURGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "REMOVE_STATUS",
+          "key": "SEAL",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CHAKRA_LOCK",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_NEGATIVE",
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 2
+        }
+      ],
+      "description": "【忍术】清除自身所有[封印/查克拉锁]与负面状态，立即抽 2 张牌。",
+      "keywords": [
+        "SEAL",
+        "CHAKRA_LOCK"
+      ]
+    },
+    {
+      "id": "UZ37",
+      "name": "封印术·缚",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CONTROL"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术】对敌方施加 1 层[封印]和 1 层[虚弱]。",
+      "keywords": [
+        "WEAK",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ38",
+      "name": "神乐心眼(香燐)",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "FORM",
+      "element": "NONE",
+      "tags": [
+        "SENSE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ACCURACY",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 35
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CRIT_CHANCE",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 35
+        }
+      ],
+      "description": "【形态】持续 3 回合：看穿敌方精确意图，敌方闪避完全无效，且你的攻击暴击率（1.5倍伤）+35%。",
+      "keywords": []
+    },
+    {
+      "id": "UZ39",
+      "name": "治愈咬(香燐)",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "HEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "HEAL",
+          "value": 30,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·阳】立即恢复 30 点 HP（每场战斗限用 2 次）。",
+      "keywords": []
+    },
+    {
+      "id": "UZ40",
+      "name": "漩涡查克拉供给",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "RESOURCE",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DAMAGE_SELF",
+          "value": 8,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 3,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SUMMON_EXTRA_ACTION",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术·0费】失去 8 点 HP，立即获得 3 点查克拉并让当前通灵兽额外行动 1 次。",
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "UZ41",
+      "name": "阴封印·百豪(水户秘传)",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "FORM",
+      "element": "YANG",
+      "tags": [
+        "HEAL",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "HEAL_PER_TURN",
+          "stacks": 1,
+          "duration": 4,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "TAIJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 4,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        }
+      ],
+      "description": "【形态·阳】持续 4 回合：每回合结束恢复 12 点 HP，体术伤害 +5。",
+      "keywords": []
+    },
+    {
+      "id": "UZ42",
+      "name": "死神面具(漩涡纳面堂)",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "YIN",
+      "tags": [
+        "EXHAUST",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DAMAGE_SELF",
+          "value": 15,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 3
+        }
+      ],
+      "description": "【忍具·消耗】若身上有[尸鬼封尽]的自损/负面后遗症则将其解除；否则献祭 15 点 HP 换取立即抽 3 张牌。",
+      "exhaust": true,
+      "keywords": []
+    },
+    {
+      "id": "UZ43",
+      "name": "尸鬼封尽",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "ULTIMATE_SEAL",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "true_damage": true,
+          "scale": "MISSING_HP",
+          "per_unit": 2
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "SET_HP",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·消耗】造成等于自身 已损失HP × 2 的真实伤害并永久封印敌方 1 个核心技；用后自身 HP 降为 1（慎用绝境技）。",
+      "keywords": [
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ44",
+      "name": "里四象封印",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DESPERATE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_PERCENT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        }
+      ],
+      "description": "【忍术·消耗】布置绝命封印（持续 2 回合），若期间自身受到致死伤害，对敌方造成 80 点绝对伤害。",
+      "keywords": [
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UZ45",
+      "name": "生命共鸣护盾",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "DEFENSE",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK_PERCENT",
+          "value": 20,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_RETENTION",
+          "stacks": 1,
+          "duration": 2,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        }
+      ],
+      "description": "【忍术·阳】获得等于你当前最大 HP 20% 的护甲，且保留一半护甲至下回合。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ46",
+      "name": "压制查克拉·汲取(长门)",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "ABSORB"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "HEAL",
+          "value": 12,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术】削弱敌方下回合 25% 伤害，自身立即获得 2 点查克拉与 12 点 HP。",
+      "keywords": [
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UZ47",
+      "name": "封术吸印(饿鬼道衍)",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "ABSORB"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ABSORB_NINJUTSU",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 25
+        }
+      ],
+      "description": "【忍术】抵消敌方下一次[忍术]伤害，并将其转化为等量护甲（至多 25 点）与 1 点查克拉。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UZ48",
+      "name": "外道·查克拉龙",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "FORBIDDEN",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "LOSE_HP",
+          "value": 20,
+          "target": "SELF"
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 50,
+          "ignore_block": true
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·阴】失去当前 20% HP，释放灵魂龙造成 50 点无视防御伤害并清空敌方增益。",
+      "keywords": []
+    },
+    {
+      "id": "UZ49",
+      "name": "特制苦无·飞雷神术式",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "HIRAISHIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "stacks": 2,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【忍具·飞雷神】造成 6 点伤害，贴上 2 层[飞雷神术式标记]，并抽 1 张牌。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ50",
+      "name": "飞雷神苦无齐射",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "HIRAISHIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 4,
+          "hits": 3
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "stacks": 3,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_CARD",
+          "card_id": "B01",
+          "cost_override": 0,
+          "temporary": true,
+          "exhaust": true
+        }
+      ],
+      "description": "【忍具·飞雷神】造成 4 点伤害 × 3 次，贴上 3 层[飞雷神术式标记]，向手牌加入 1 张 0 费苦无。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ51",
+      "name": "飞雷神之术",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 60
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 25
+        }
+      ],
+      "description": "【忍术·飞雷神】本回合速度 +25（闪避率 +60%）；若目标带有[术式标记]，本牌费用变为 0。",
+      "cost_rules": [
+        {
+          "type": "TARGET_HAS_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "min": 1,
+          "override": 0
+        }
+      ],
+      "keywords": [
+        "SPEED",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ52",
+      "name": "飞雷神二段",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "BURST",
+        "IGNORE_BLOCK",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "target": "ENEMY",
+          "max_units": 1
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 26,
+          "ignore_block": true,
+          "guaranteed_hit": true
+        }
+      ],
+      "description": "【忍术·飞雷神】消耗 1 层[术式标记]：必定命中，造成 26 点无视护甲的斩击伤害。",
+      "upgrade": {
+        "name": "飞雷神二段+",
+        "effects": [
+          {
+            "action": "CONSUME_STATUS",
+            "key": "HIRAISHIN_MARK",
+            "target": "ENEMY",
+            "max_units": 1
+          },
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 36,
+            "ignore_block": true,
+            "guaranteed_hit": true
+          }
+        ]
+      },
+      "keywords": [
+        "BLOCK",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ53",
+      "name": "飞雷神·互瞬回旋之术",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "COUNTER",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "target": "ENEMY",
+          "max_units": 1
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_ATTACK",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        }
+      ],
+      "description": "【忍术·飞雷神】消耗 1 层[术式标记]：免疫敌方下次攻击，并将该伤害 100% 反弹给敌方。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ54",
+      "name": "时空间结界·导雷",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "DEFENSE",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 12,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ABSORB_RANGED_ULT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术·飞雷神】获得 12 点护甲；若敌方本回合释放远程大招/飞行忍术，将其完全吞噬并免疫该次伤害。",
+      "keywords": [
+        "BLOCK",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ55",
+      "name": "飞雷神·时空连斩",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "MULTI_HIT",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "scale": "TARGET_STATUS",
+          "per_unit": 10,
+          "scale_key": "HIRAISHIN_MARK"
+        }
+      ],
+      "description": "【体术·飞雷神】根据目标[术式标记]层数，造成 10 × 层数 点伤害（不消耗标记，至多 3 层）。",
+      "keywords": [
+        "TAI_ATK",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ56",
+      "name": "螺旋闪光超轮舞吼三式",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "FINISHER",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "ignore_block": true,
+          "guaranteed_hit": true,
+          "scale": "TARGET_STATUS",
+          "per_unit": 27,
+          "scale_key": "HIRAISHIN_MARK",
+          "consume_scale": true
+        }
+      ],
+      "description": "【忍术·飞雷神】需目标至少有 2 层[术式标记]：消耗全部标记，造成 18 × 消耗层数 点暴击伤害（1.5倍伤）。",
+      "requirements": [
+        {
+          "type": "TARGET_STATUS_AT_LEAST",
+          "key": "HIRAISHIN_MARK",
+          "min": 2
+        }
+      ],
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ57",
+      "name": "术式扩散",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "stacks": 1,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NINJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 3
+        }
+      ],
+      "description": "【忍术·飞雷神·0费】目标已有[术式标记]时，标记层数翻倍（上限 3 层），本回合忍术伤害 +3。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ58",
+      "name": "时空瞬身截击",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "target": "ENEMY",
+          "max_units": 1
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CHARGE",
+          "target": "ENEMY"
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 15
+        }
+      ],
+      "description": "【体术·飞雷神】若敌方正在蓄力，消耗 1 层[术式标记]立即打断蓄力并造成 15 点伤害（否则造成 10 点伤害）。",
+      "requirements": [
+        {
+          "type": "TARGET_HAS_STATUS",
+          "key": "CHARGE",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "TAI_ATK",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ59",
+      "name": "苦无回收",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "TOOL",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "DRAW",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "RETURN_FROM_DISCARD",
+          "key": "HIRAISHIN",
+          "flag": "TAG"
+        }
+      ],
+      "description": "【忍具·飞雷神·0费】从弃牌堆将 1 张[飞雷神]或[忍具]牌拿回手牌。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ60",
+      "name": "时空残影",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "CLONE",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "CONSUME_STATUS",
+          "key": "HIRAISHIN_MARK",
+          "target": "ENEMY",
+          "max_units": 1
+        },
+        {
+          "action": "SUMMON_CLONE",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_BLOCK",
+          "value": 10,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·飞雷神】消耗 1 层[术式标记]：立即召唤 2 个[影分身]并获得 10 点护甲。",
+      "keywords": [
+        "SHADOW_CLONE",
+        "BLOCK",
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ61",
+      "name": "黄金闪光",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "FORM",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "FORM",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "HIRAISHIN_FREE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 20
+        }
+      ],
+      "description": "【形态·飞雷神】每回合首次打出的[飞雷神]卡牌费用为 0，且自动给敌方贴上 1 层[术式标记]。",
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ62",
+      "name": "飞雷神·绝对回避",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "HIRAISHIN",
+        "EXHAUST",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        },
+        {
+          "action": "SET_FLAG",
+          "flag": "NEXT_CHAKRA",
+          "value": 1
+        }
+      ],
+      "description": "【忍术·飞雷神·消耗】本回合完全闪避敌方常规攻击，且下回合查克拉 +1。",
+      "exhaust": true,
+      "keywords": [
+        "HIRAISHIN_MARK"
+      ]
+    },
+    {
+      "id": "UZ63",
+      "name": "凝聚自然能量",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 8,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_NATURE",
+          "value": 40,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·自然】获得 8 点护甲，仙术槽 +40（满 100 自动进入[仙人模式]）。",
+      "keywords": [
+        "BLOCK",
+        "NATURE_ENERGY"
+      ]
+    },
+    {
+      "id": "UZ64",
+      "name": "仙法·静心感应",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_NATURE",
+          "value": 25,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【忍术·自然·0费】仙术槽 +25，看破敌方意图，抽 1 张牌。",
+      "keywords": [
+        "NATURE_ENERGY"
+      ]
+    },
+    {
+      "id": "UZ65",
+      "name": "仙人模式",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "FORM",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SAGE_MODE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 0
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 8
+        }
+      ],
+      "description": "【形态·自然】需仙术槽 ≥ 50（或消耗 2 个影分身）：全伤害 +8，护甲穿透 +50%，免疫风遁反伤。",
+      "requirements": [
+        {
+          "type": "NATURE_AT_LEAST",
+          "key": "",
+          "min": 50
+        },
+        {
+          "type": "CLONES_AT_LEAST",
+          "key": "",
+          "min": 2
+        }
+      ],
+      "require_any": true,
+      "keywords": [
+        "SHADOW_CLONE",
+        "BLOCK",
+        "NATURE_ENERGY"
+      ]
+    },
+    {
+      "id": "UZ66",
+      "name": "仙法·蛙组手",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【体术·自然】造成 14 点伤害；在[仙人模式]下必定命中且无视全部护甲，附带[眩晕] 1 回合。",
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK",
+        "NATURE_ENERGY",
+        "STUN"
+      ]
+    },
+    {
+      "id": "UZ67",
+      "name": "仙法·蛙鸣",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "GENJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "CONTROL",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 15,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "GENJUTSU_CONFUSE",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术·自然】需[仙人模式]：造成 15 点精神伤害并强制目标[混乱/麻痹] 2 回合。",
+      "requirements": [
+        {
+          "type": "SAGE_MODE",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "NATURE_ENERGY",
+        "PARALYZE",
+        "GENJUTSU_CONFUSE"
+      ]
+    },
+    {
+      "id": "UZ68",
+      "name": "仙法·超大玉螺旋多连丸",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "MULTI_HIT",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14,
+          "hits": 3
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14,
+          "hits": 2,
+          "conditions": [
+            {
+              "type": "SELF_HAS_STATUS",
+              "key": "SAGE_MODE",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·自然】造成 14 点伤害 × 3 次（在[仙人模式]下提升至 × 5 次）。",
+      "keywords": [
+        "NATURE_ENERGY"
+      ]
+    },
+    {
+      "id": "UZ69",
+      "name": "仙法·五右卫门",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "SAGE",
+        "MIXED",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 32
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 8,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】需[仙人模式]或[蛤蟆]系通灵：造成 32 点复合伤害并施加 8 层[灼烧]。",
+      "requirements": [
+        {
+          "type": "SAGE_MODE",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "SUMMON_ACTIVE_TAG",
+          "key": "TOAD",
+          "min": 0
+        }
+      ],
+      "require_any": true,
+      "keywords": [
+        "NATURE_ENERGY",
+        "BURN",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "UZ70",
+      "name": "九尾查克拉泄露",
+      "clan": "UZUMAKI",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU",
+        "RESOURCE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DAMAGE_SELF",
+          "value": 6,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_BIJUU",
+          "value": 30,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 2
+        }
+      ],
+      "description": "【忍术·尾兽·0费】失去 6 点 HP，立即获得 2 点查克拉与 +30 尾兽槽，抽 2 张牌。",
+      "keywords": [
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ71",
+      "name": "妖狐之衣·三尾",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "FORM",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 10
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BIJUU_CORROSION",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 3
+        }
+      ],
+      "description": "【形态·尾兽】每回合全攻击 +6、获得 10 点护甲；每次攻击额外附加 3 点尾兽腐蚀伤害。",
+      "keywords": [
+        "BLOCK",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ72",
+      "name": "尾兽暴走·四尾",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "FORM",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU",
+        "RAGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CHAKRA_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        },
+        {
+          "action": "ADD_CURSE",
+          "card_id": "TOKEN_WANTED",
+          "amount": 2
+        }
+      ],
+      "description": "【形态·尾兽】全攻击 +12，每回合额外 +1 查克拉；但向抽牌堆洗入 2 张[失去理智]（抽到扣 6 HP）。",
+      "keywords": [
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ73",
+      "name": "妖狐之手·抓取",
+      "clan": "UZUMAKI",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【体术·尾兽】造成 12 点伤害，破除目标闪避并使其速度 -8。",
+      "keywords": [
+        "TAI_ATK",
+        "SPEED",
+        "BIJUU_GAUGE",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "UZ74",
+      "name": "尾兽咆哮",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU",
+        "SUPPRESS"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 18
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 20,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·尾兽】造成 18 点伤害，震碎敌方 20 点护甲并施加 2 层[虚弱]。",
+      "keywords": [
+        "BLOCK",
+        "BIJUU_GAUGE",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UZ75",
+      "name": "尾兽玉",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU",
+        "FINISHER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 65
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 999,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·尾兽】需尾兽槽 ≥ 60 或处于 KCM 模式：造成 65 点毁灭伤害，摧毁目标全部护甲。",
+      "requirements": [
+        {
+          "type": "BIJUU_AT_LEAST",
+          "key": "",
+          "min": 60
+        },
+        {
+          "type": "KCM_MODE",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "require_any": true,
+      "keywords": [
+        "BLOCK",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ76",
+      "name": "九尾查克拉模式 (KCM)",
+      "clan": "UZUMAKI",
+      "cost": 3,
+      "type": "FORM",
+      "element": "YANG",
+      "tags": [
+        "BIJUU",
+        "FORM",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "REMOVE_NEGATIVE",
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "KCM",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 0
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CHAKRA_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 2
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 20
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 20
+        }
+      ],
+      "description": "【形态·阳】清除所有[失去理智]与负面状态，每回合查克拉 +2、速度 +20，每回合首击必闪。",
+      "keywords": [
+        "SPEED",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ77",
+      "name": "九喇嘛连接·尾兽化",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "FORM",
+      "element": "BIJUU",
+      "tags": [
+        "BIJUU",
+        "ULTIMATE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 25
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 15
+        }
+      ],
+      "description": "【形态·尾兽】需处于 KCM 模式：每回合自动获 25 护甲，全伤害 +15，且[尾兽玉]费用 -2。",
+      "requirements": [
+        {
+          "type": "KCM",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ78",
+      "name": "九尾分身·自然汲取",
+      "clan": "UZUMAKI",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NATURE",
+      "tags": [
+        "SAGE",
+        "BIJUU",
+        "NATURE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SUMMON_CLONE",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NATURE_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CHAKRA_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术·自然】召唤 1 个特殊尾兽分身，每回合为你增加 +50 仙术槽与 1 点查克拉。",
+      "keywords": [
+        "NATURE_ENERGY",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ79",
+      "name": "六道仙人模式",
+      "clan": "UZUMAKI",
+      "cost": 4,
+      "type": "FORM",
+      "element": "SIX_PATHS",
+      "tags": [
+        "ULTIMATE",
+        "SIX_PATHS"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SIX_PATHS",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 0
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 20
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CONTROL_IMMUNITY",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【形态·六道】需[仙人模式]或[KCM]：每回合全伤害 +20，完全免疫所有控制与异常状态。",
+      "requirements": [
+        {
+          "type": "SAGE_MODE",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "KCM_MODE",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "require_any": true,
+      "keywords": [
+        "NATURE_ENERGY",
+        "BIJUU_GAUGE"
+      ]
+    },
+    {
+      "id": "UZ80",
+      "name": "六道·超大玉螺旋手里剑",
+      "clan": "UZUMAKI",
+      "cost": 5,
+      "type": "NINJUTSU",
+      "element": "SIX_PATHS",
+      "tags": [
+        "ULTIMATE",
+        "EXHAUST",
+        "SIX_PATHS"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 110,
+          "ignore_block": true,
+          "true_damage": true
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·六道·消耗】需[六道仙人模式]：造成 110 点无视防御与减伤的绝对伤害，施加全面[破防]。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "SIX_PATHS",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "NATURE_ENERGY",
+        "VULNERABLE"
+      ]
+    },
+    {
+      "id": "UC01",
+      "name": "火遁·豪火球之术",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "BURN",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 8 点伤害，施加 4 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC02",
+      "name": "火遁·凤仙火之术",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "MULTI_HIT",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 3,
+          "hits": 4
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 3 点伤害 × 4 次，每次命中施加 1 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC03",
+      "name": "火遁·凤仙花爪红",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "TOOL",
+        "MULTI_HIT",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 5,
+          "hits": 4
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 5 点伤害 × 4 次，共施加 4 层[灼烧]；同时享受忍具加成。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC04",
+      "name": "火遁·龙火之术",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "COMBO",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10,
+          "conditions": [
+            {
+              "type": "TARGET_STUNNED_OR_ROOTED",
+              "key": "",
+              "min": 0
+            }
+          ]
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true,
+          "conditions": [
+            {
+              "type": "TARGET_STUNNED_OR_ROOTED",
+              "key": "",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·火】造成 10 点伤害；若敌方处于[定身]或[麻痹]，伤害翻倍并加 4 层[灼烧]。",
+      "keywords": [
+        "BURN",
+        "PARALYZE",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "UC05",
+      "name": "火遁·豪龙火之术",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "WEATHER",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 18
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 6,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "RAIN_CLOUD",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false
+        }
+      ],
+      "description": "【忍术·火】造成 18 点伤害，施加 6 层[灼烧]，并在场上生成[雷雨云]天气。",
+      "keywords": [
+        "THUNDERCLOUD",
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC06",
+      "name": "火遁·豪火灭却(斑)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "AOE",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 24,
+          "guaranteed_hit": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 10,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 24 点必定命中的广域伤害，施加 10 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC07",
+      "name": "火遁·豪火灭失",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "PIERCE",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 20,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 5,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·火】造成 20 点集中穿透伤害，施加 5 层[灼烧]。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC08",
+      "name": "火遁·爆风乱舞(带土)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "KAMUI",
+        "COMBO",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 22
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 6,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10,
+          "conditions": [
+            {
+              "type": "SELF_HAS_STATUS",
+              "key": "INTANGIBLE",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【忍术·火】造成 22 点伤害，施加 6 层[灼烧]；处于[虚化]下费用 -1 且伤害 +10。",
+      "cost_rules": [
+        {
+          "type": "SELF_HAS_STATUS",
+          "key": "INTANGIBLE",
+          "min": 1,
+          "delta": -1
+        }
+      ],
+      "keywords": [
+        "INTANGIBLE",
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC09",
+      "name": "宇智波流·操手里剑之术",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "RANGED"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 4,
+          "hits": 3
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 2,
+          "hits": 3,
+          "conditions": [
+            {
+              "type": "TARGET_STATUS_AT_LEAST",
+              "key": "BURN",
+              "min": 1
+            }
+          ]
+        }
+      ],
+      "description": "【忍具】造成 4 点伤害 × 3 次；若目标身上有[灼烧]，每次伤害 +2。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC10",
+      "name": "钢丝牵引·死角折射",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "NONE",
+      "tags": [
+        "ANTI_DODGE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 7,
+          "guaranteed_hit": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍具】造成 7 点必定命中伤害，施加[束缚]（速度 -10，配合龙火翻倍）。",
+      "keywords": [
+        "SPEED",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "UC11",
+      "name": "宇智波流·日晕舞",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "SWORD",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DRAW",
+          "value": 1,
+          "conditions": [
+            {
+              "type": "HAND_HAS_TAG",
+              "key": "FIRE",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【体术·火】造成 16 点炎剑伤害，施加 4 层[灼烧]；若手里有其他火遁牌，抽 1 张牌。",
+      "keywords": [
+        "TAI_ATK",
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC12",
+      "name": "宇智波反弹(焰团扇)",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "WIND",
+      "tags": [
+        "COUNTER",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 15,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_ATTACK",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        }
+      ],
+      "description": "【忍具·风】获得 15 点护甲；敌方下次攻击你时，反弹 100% 伤害并使其受风遁击退。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC13",
+      "name": "焰团扇·风遁阵",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "TOOL",
+      "element": "WIND",
+      "tags": [
+        "BREAK",
+        "WIND"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 3,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍具·风】造成 10 点伤害，吹散敌方 1 个增益 Buff，目标[灼烧]层数 +3。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC14",
+      "name": "火焰之刃·燃尽",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "BURST",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "scale": "TARGET_STATUS",
+          "per_unit": 4,
+          "scale_key": "BURN",
+          "consume_scale": true,
+          "multiplier": 0.5
+        }
+      ],
+      "description": "【体术·火】消耗目标当前一半的[灼烧]层数，造成 消耗层数 × 4 点瞬间斩击伤害。",
+      "keywords": [
+        "TAI_ATK",
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC15",
+      "name": "灼烧蔓延",
+      "clan": "UCHIHA",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "SUPPORT",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "AMPLIFY_STATUS",
+          "key": "BURN",
+          "value": 50,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·火·0费】使敌方当前身上的[灼烧]层数立即增加 50%。",
+      "keywords": [
+        "BURN"
+      ]
+    },
+    {
+      "id": "UC16",
+      "name": "宇智波的傲慢",
+      "clan": "UCHIHA",
+      "cost": 0,
+      "type": "FORM",
+      "element": "NONE",
+      "tags": [
+        "BLOODLINE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "CHAKRA_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1,
+          "conditions": [
+            {
+              "type": "SELF_HP_BELOW_PERCENT",
+              "key": "",
+              "min": 50
+            }
+          ]
+        }
+      ],
+      "description": "【形态·0费】当自身 HP < 50% 时每回合额外 +1 查克拉；但受到的治疗恢复效果减半。",
+      "keywords": []
+    },
+    {
+      "id": "UC17",
+      "name": "写轮眼·一勾玉",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SHARINGAN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 25
+        }
+      ],
+      "description": "【形态·瞳术】看破敌方意图；受击时有 25% 概率闪避并抽 1 张牌。",
+      "keywords": [
+        "SHARINGAN"
+      ]
+    },
+    {
+      "id": "UC18",
+      "name": "写轮眼·二勾玉",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SHARINGAN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 35
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "TAIJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 3
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE_COUNTER",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        }
+      ],
+      "description": "【形态·瞳术】闪避率升至 35%，体术伤害 +3；每次成功闪避对敌方造成 5 点反击伤害。",
+      "keywords": [
+        "SHARINGAN"
+      ]
+    },
+    {
+      "id": "UC19",
+      "name": "写轮眼·三勾玉",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SHARINGAN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 45
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DAMAGE_TAKEN_MULT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": -20
+        }
+      ],
+      "description": "【形态·瞳术】闪避率升至 45%，受击伤害 -20%，并解锁[写轮眼拷贝]。",
+      "keywords": [
+        "SHARINGAN"
+      ]
+    },
+    {
+      "id": "UC20",
+      "name": "写轮眼·动态视力",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DODGE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 80
+        }
+      ],
+      "description": "【忍术·瞳术】本回合获得 80% 闪避率（对常规体术/忍具/普通忍术有效）。",
+      "keywords": []
+    },
+    {
+      "id": "UC21",
+      "name": "写轮眼·忍术拷贝",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "COPY",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "COPY_LAST_ENEMY_SKILL"
+        }
+      ],
+      "description": "【忍术·瞳术】需开启[写轮眼]：复制敌方上一回合技能，生成 1 张 -1 费临时攻击/防御牌入手。",
+      "requirements": [
+        {
+          "type": "SELF_HAS_STATUS",
+          "key": "SHARINGAN",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "SHARINGAN"
+      ]
+    },
+    {
+      "id": "UC22",
+      "name": "宇智波剑术·瞬斩",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "SWORD"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 9
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6,
+          "conditions": [
+            {
+              "type": "DODGED_THIS_TURN",
+              "key": "",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【体术】造成 9 点伤害；若本回合内你成功闪避过攻击，伤害提升至 15 点。",
+      "keywords": [
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UC23",
+      "name": "草薙剑·绝断",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "SWORD",
+        "PIERCE",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 18,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLEED",
+          "stacks": 2,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【体术·雷】造成 18 点无视护甲伤害，施加 2 层[撕裂]。",
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK",
+        "TEAR"
+      ]
+    },
+    {
+      "id": "UC24",
+      "name": "狮子连弹",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "CRIT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 16
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8,
+          "conditions": [
+            {
+              "type": "ENEMY_ATTACKED_LAST_TURN",
+              "key": "",
+              "min": 0
+            }
+          ]
+        }
+      ],
+      "description": "【体术】造成 16 点伤害；若上回合敌方刚攻击过你，触发反击暴击造成 24 点伤害。",
+      "keywords": [
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UC25",
+      "name": "瞬身止水·残像斩",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "NONE",
+      "tags": [
+        "MOBILITY",
+        "MULTI_HIT"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 7,
+          "hits": 3
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 15
+        },
+        {
+          "action": "GAIN_BLOCK",
+          "value": 8,
+          "target": "SELF"
+        }
+      ],
+      "description": "【体术】造成 7 点伤害 × 3 次，速度 +15 并获得 8 点护甲。",
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK",
+        "SPEED"
+      ]
+    },
+    {
+      "id": "UC26",
+      "name": "乌鸦分身术(鼬)",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DODGE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLIND",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术】免疫下一次受到的单体攻击，并使攻击者[致盲] 1 回合。",
+      "keywords": [
+        "BLIND_ACC"
+      ]
+    },
+    {
+      "id": "UC27",
+      "name": "泡沫(指尖幻术)",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "CONTROL",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ACCURACY",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true,
+          "status_value": -50
+        }
+      ],
+      "description": "【幻术】造成 8 点精神伤害，使敌方下回合命中率降低 50%。",
+      "keywords": []
+    },
+    {
+      "id": "UC28",
+      "name": "魔幻·枷杭之术",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "HARD_CONTROL",
+        "EXHAUST",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 12,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术·消耗】对敌方施加 1 回合[幻术/混乱]，使其无法行动并自残 12 点伤害。",
+      "exhaust": true,
+      "keywords": [
+        "STUN",
+        "GENJUTSU_CONFUSE"
+      ]
+    },
+    {
+      "id": "UC29",
+      "name": "魔幻·镜天地转",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "COUNTER",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_GENJUTSU",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        }
+      ],
+      "description": "【幻术】反制护盾：若敌方本回合向你施加负面状态/幻术，将其 100% 反弹给敌方并加倍。",
+      "keywords": []
+    },
+    {
+      "id": "UC30",
+      "name": "魔幻·奈烙见之术",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "WEAKEN",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "FEAR",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【幻术】使目标陷入恐惧，未来 2 回合内造成的全伤害降低 35%。",
+      "keywords": []
+    },
+    {
+      "id": "UC31",
+      "name": "雷遁·千鸟",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "PIERCE",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 22,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·雷】造成 22 点完全无视护甲的穿刺伤害，附加 1 层[麻痹]；本回合自身速度 -3。",
+      "keywords": [
+        "BLOCK",
+        "SPEED",
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "UC32",
+      "name": "千鸟锐枪",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "RANGED",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14,
+          "ignore_block": true
+        }
+      ],
+      "description": "【千鸟锐枪】造成 14 点穿透伤害；若目标处于[麻痹]状态，本牌费用变为 0。",
+      "cost_rules": [
+        {
+          "type": "TARGET_HAS_STATUS",
+          "key": "PARALYZE",
+          "min": 1,
+          "override": 0
+        }
+      ],
+      "keywords": [
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "UC33",
+      "name": "千鸟流",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "COUNTER",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 14
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "COUNTER_DAMAGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 10
+        }
+      ],
+      "description": "【忍术·雷】造成 14 点伤害，附加 2 层[麻痹]，且本回合内近战攻击你的敌人必受 10 点雷击反伤。",
+      "keywords": [
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "UC34",
+      "name": "千鸟刃",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "ENCHANT",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "LIGHTNING_ENCHANT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        }
+      ],
+      "description": "【忍术·雷】造成 8 点伤害；本回合你的所有[体术]牌额外附带 5 点穿透雷伤与 1 层[麻痹]。",
+      "keywords": [
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "UC35",
+      "name": "千鸟千本",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "MULTI_HIT",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 3,
+          "hits": 5,
+          "ignore_block": true
+        }
+      ],
+      "description": "【忍术·雷】造成 3 点无视护甲伤害 × 5 次。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC36",
+      "name": "雷遁·伪暗",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "PIERCE",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 20,
+          "ignore_block": true
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·雷】造成 20 点高压雷枪伤害，破除敌方护盾与结界。",
+      "keywords": []
+    },
+    {
+      "id": "UC37",
+      "name": "雷雨云召唤",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "WATER",
+      "tags": [
+        "WEATHER",
+        "WATER"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "RAIN_CLOUD",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "LIGHTNING_BOOST",
+          "stacks": 1,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 30
+        }
+      ],
+      "description": "【忍术·水】召唤[雷雨云]持续 3 回合：雷遁伤害 +30%，并激活 0 费[麒麟]。",
+      "keywords": [
+        "THUNDERCLOUD"
+      ]
+    },
+    {
+      "id": "UC38",
+      "name": "雷遁·麒麟",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "FINISHER",
+        "WEATHER",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 55
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·雷】若场上有[雷雨云]或目标[灼烧] ≥ 8 层，本牌费用变为 0！造成 55 点雷遁天灾伤害与[麻痹]。",
+      "cost_rules": [
+        {
+          "type": "SELF_HAS_STATUS",
+          "key": "RAIN_CLOUD",
+          "min": 1,
+          "override": 0
+        },
+        {
+          "type": "TARGET_STATUS_AT_LEAST",
+          "key": "BURN",
+          "min": 8,
+          "override": 0
+        }
+      ],
+      "keywords": [
+        "THUNDERCLOUD",
+        "BURN",
+        "PARALYZE"
+      ]
+    },
+    {
+      "id": "UC39",
+      "name": "天之咒印·状态一",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "CURSE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 4
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CHAKRA_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【形态·咒印】全攻击伤害 +4，每回合开始查克拉 +1；每次打高费牌自身扣 2 HP。",
+      "keywords": []
+    },
+    {
+      "id": "UC40",
+      "name": "咒印状态二",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "CURSE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 9
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 30
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SELF_DAMAGE_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 4
+        }
+      ],
+      "description": "【形态·咒印】全攻击伤害 +9，获得[飞行]（近战回避 +30%）；每回合结束扣 4 HP。",
+      "keywords": []
+    },
+    {
+      "id": "UC41",
+      "name": "黑色千鸟(羽击千鸟)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "CURSE",
+        "BURST",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 36,
+          "ignore_block": true
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CHARGE",
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·雷】需处于[咒印]状态：造成 36 点无视护甲伤害并强行打断敌方蓄力。",
+      "requirements": [
+        {
+          "type": "SELF_HAS_STATUS",
+          "key": "CURSE",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC42",
+      "name": "大蛇流·替身术",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "HEAL",
+        "EXHAUST"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "REMOVE_NEGATIVE",
+          "target": "SELF"
+        },
+        {
+          "action": "HEAL",
+          "value": 20,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【忍术·消耗】蜕皮脱身：清除自身所有负面状态，恢复 20 点 HP，抽 1 张牌。",
+      "exhaust": true,
+      "keywords": []
+    },
+    {
+      "id": "UC43",
+      "name": "潜影多蛇手",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "NONE",
+      "tags": [
+        "POISON"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 7
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "POISON",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术】造成 7 点伤害，施加 4 层[中毒]与 1 回合[定身]。",
+      "keywords": [
+        "POISON",
+        "ROOT"
+      ]
+    },
+    {
+      "id": "UC44",
+      "name": "咒印解放·暴虐",
+      "clan": "UCHIHA",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "CURSE",
+        "RESOURCE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DAMAGE_SELF",
+          "value": 8,
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "NINJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 6
+        }
+      ],
+      "description": "【忍术·0费】失去 8 点 HP，立即获得 2 点查克拉与本回合 +6 忍术伤害。",
+      "keywords": []
+    },
+    {
+      "id": "UC45",
+      "name": "万花筒写轮眼",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "MANGEKYO",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 0
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SHARINGAN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        }
+      ],
+      "description": "【形态·瞳术】瞳术伤害 +40%，幻术无视普通抗性；使用万花筒卡牌会叠加[失明度]。",
+      "keywords": [
+        "BLINDNESS",
+        "SHARINGAN"
+      ]
+    },
+    {
+      "id": "UC46",
+      "name": "瞳术·天照",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "DOUJUTSU",
+        "AMATERASU",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "AMATERASU",
+          "stacks": 8,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·火·瞳术】造成 10 点伤害，施加 8 层永不熄灭的[黑炎]；失明度 +2。",
+      "keywords": [
+        "BLINDNESS",
+        "BLACK_FLAME"
+      ]
+    },
+    {
+      "id": "UC47",
+      "name": "炎遁·加具土命",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "DOUJUTSU",
+        "AMATERASU",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 0,
+          "scale": "TARGET_STATUS",
+          "per_unit": 4,
+          "scale_key": "AMATERASU",
+          "conditions": [
+            {
+              "type": "TARGET_HAS_STATUS",
+              "key": "AMATERASU",
+              "min": 0
+            }
+          ]
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "AMATERASU",
+          "stacks": 4,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true,
+          "conditions": [
+            {
+              "type": "TARGET_HAS_STATUS",
+              "key": "AMATERASU",
+              "min": 0,
+              "negate": true
+            }
+          ]
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·火·瞳术】造成 目标黑炎层数 × 4 点伤害（不消耗黑炎；若无黑炎则施加 4 层）；失明度 +1。",
+      "keywords": [
+        "BLINDNESS",
+        "BLACK_FLAME"
+      ]
+    },
+    {
+      "id": "UC48",
+      "name": "炎遁·黑炎荆棘盾",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "DOUJUTSU",
+        "DEFENSE",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 18,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "THORNS_BURN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 5
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·火·瞳术】获得 18 点护甲；本回合近战攻击你的敌人必定沾染 5 层[黑炎]；失明度 +1。",
+      "keywords": [
+        "BLOCK",
+        "BLINDNESS",
+        "BLACK_FLAME"
+      ]
+    },
+    {
+      "id": "UC49",
+      "name": "炎遁·八坂之勾玉黑炎",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "FIRE",
+      "tags": [
+        "DOUJUTSU",
+        "BURST",
+        "FIRE"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 24
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "AMATERASU",
+          "stacks": 6,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "DETONATE_STATUS",
+          "key": "AMATERASU",
+          "per_unit": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·火·瞳术】造成 24 点伤害，叠加 6 层[黑炎]并立即触发 1 次黑炎结算；失明度 +2。",
+      "keywords": [
+        "BLINDNESS",
+        "BLACK_FLAME"
+      ]
+    },
+    {
+      "id": "UC50",
+      "name": "瞳术·月读",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "HARD_CONTROL",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 32,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 3,
+          "target": "SELF"
+        }
+      ],
+      "description": "【幻术·瞳术】无视普通幻术抗性：造成 32 点真实精神伤害并[眩晕]目标 2 回合（Boss 1回合）；失明度 +3。",
+      "requirements": [
+        {
+          "type": "MANGEKYO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLINDNESS",
+        "STUN"
+      ]
+    },
+    {
+      "id": "UC51",
+      "name": "瞳术·神威(虚化/带土)",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "DOUJUTSU",
+        "INVINCIBLE",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "INTANGIBLE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·时空·瞳术】本回合进入[虚化]（100%免疫物理与忍术攻击），但本回合无法再出攻击牌；失明度 +1。",
+      "keywords": [
+        "INTANGIBLE",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC52",
+      "name": "瞳术·神威(空间扭曲)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "DOUJUTSU",
+        "PIERCE",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 36,
+          "ignore_block": true,
+          "true_damage": true
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·时空·瞳术】造成 36 点无视护甲与减伤的真实伤害，并移除目标 1 个增益 Buff；失明度 +2。",
+      "requirements": [
+        {
+          "type": "MANGEKYO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC53",
+      "name": "神威·手里剑",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TOOL",
+      "element": "SPACE_TIME",
+      "tags": [
+        "DOUJUTSU",
+        "CLEAR",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 15
+        },
+        {
+          "action": "REMOVE_CLONES",
+          "value": 0,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍具·时空·瞳术】造成 15 点空间切割伤害，直接消除敌方分身或外衣状态；失明度 +1。",
+      "keywords": [
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC54",
+      "name": "双神威·神威雷切",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "DOUJUTSU",
+        "ULTIMATE",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 55,
+          "ignore_block": true,
+          "true_damage": true
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 3,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·雷·瞳术】需双眼完好；虚实结合：本回合免疫反击与陷阱，造成 55 点绝对穿刺真实伤害；失明度 +3。",
+      "requirements": [
+        {
+          "type": "MANGEKYO",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "LOST_EYES_LESS_THAN",
+          "key": "",
+          "min": 1
+        }
+      ],
+      "keywords": [
+        "LOST_EYES",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC55",
+      "name": "瞳术·别天神(止水)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "ULTIMATE",
+        "EXHAUST",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "GENJUTSU_CONFUSE",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 4,
+          "target": "SELF"
+        }
+      ],
+      "description": "【幻术·消耗·瞳术】每场限用 1 次：最高阶精神支配，强制敌方下回合将强力攻击打向自身并跳过 1 回合；失明度 +4。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "MANGEKYO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLINDNESS",
+        "STUN"
+      ]
+    },
+    {
+      "id": "UC56",
+      "name": "乌鸦守护·别天神自动触发",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "COUNTER",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_GENJUTSU",
+          "stacks": 1,
+          "duration": 2,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 3,
+          "target": "SELF"
+        }
+      ],
+      "description": "【幻术·瞳术】潜伏反制：当即将受[幻术/精神控制]时自动免疫反弹，并为你提供 3 点查克拉。",
+      "keywords": []
+    },
+    {
+      "id": "UC57",
+      "name": "禁术·伊邪那岐",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "FORBIDDEN",
+        "REVIVE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "SET_IZANAGI",
+          "duration": 3,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_LOST_EYE",
+          "amount": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·禁术·消耗】消耗 1 只完好眼睛：持续 3 回合，若期间受到致死伤害则改写现实复活（回复 50% 最大 HP 并清负面）；本场消耗，已废眼数≥2 时无法打出。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "LOST_EYES_LESS_THAN",
+          "key": "",
+          "min": 2
+        }
+      ],
+      "keywords": [
+        "IZANAGI",
+        "LOST_EYES"
+      ]
+    },
+    {
+      "id": "UC58",
+      "name": "禁术·伊邪那美",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "GENJUTSU",
+      "element": "YIN",
+      "tags": [
+        "FORBIDDEN",
+        "LOOP",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "IZANAMI",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true,
+          "ignore_immunity": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true,
+          "ignore_immunity": true
+        },
+        {
+          "action": "ADD_LOST_EYE",
+          "amount": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【幻术·禁术·消耗】消耗 1 只完好眼睛：无视任何常规幻术免疫，锁死目标命运循环 2 回合（跳过主要攻击并自损挣扎）；本场消耗，已废眼数≥2 时无法打出。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "MANGEKYO",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "LOST_EYES_LESS_THAN",
+          "key": "",
+          "min": 2
+        }
+      ],
+      "keywords": [
+        "IZANAMI",
+        "STUN",
+        "LOST_EYES"
+      ]
+    },
+    {
+      "id": "UC59",
+      "name": "永恒万花筒写轮眼",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "ULTIMATE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ENABLE_ETERNAL_MANGEKYO",
+          "target": "SELF"
+        },
+        {
+          "action": "CLEAR_LOST_EYES",
+          "target": "SELF"
+        }
+      ],
+      "description": "【形态·瞳术】觉醒永恒万花筒：永久清零并免疫[失明度]，同时清除所有已废眼、恢复双眼；所有瞳术卡牌费用 -1，解锁完全体须佐。",
+      "keywords": [
+        "SHARINGAN",
+        "BLINDNESS",
+        "LOST_EYES"
+      ]
+    },
+    {
+      "id": "UC60",
+      "name": "瞳力爆发·视界过载",
+      "clan": "UCHIHA",
+      "cost": 0,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "RESOURCE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 3,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 3
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·0费·瞳术】失明度 +3（永恒眼下无副作用），立即抽 3 张牌并获得 2 点查克拉。",
+      "keywords": [
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC61",
+      "name": "双眼共鸣·瞬发",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "DOUJUTSU",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "DOUBLE_NEXT_DOUJUTSU",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        }
+      ],
+      "description": "【忍术·瞳术】需双眼完好：本回合你打出的下一张[瞳术]卡牌将连续触发两次效果。",
+      "requirements": [
+        {
+          "type": "LOST_EYES_LESS_THAN",
+          "key": "",
+          "min": 1
+        }
+      ],
+      "keywords": [
+        "LOST_EYES"
+      ]
+    },
+    {
+      "id": "UC62",
+      "name": "血色宿命(越战越强)",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "BLOODLINE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "NINJUTSU_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 3
+        }
+      ],
+      "description": "【形态】本场战斗中每损失 10% 最大 HP，你的全忍术与瞳术伤害永久 +3。",
+      "keywords": []
+    },
+    {
+      "id": "UC63",
+      "name": "须佐能乎·肋骨",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "DEFENSE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 24,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "COUNTER_DAMAGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 10
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·须佐】获得 24 点保留护甲，近战攻击你的敌人受到 10 点反伤；失明度 +1。",
+      "keywords": [
+        "BLOCK",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC64",
+      "name": "须佐能乎·骷髅巨拳",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 26
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 999,
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【体术·须佐】造成 26 点巨力伤害，击碎目标全部护甲并使其下回合攻击 -20%；失明度 +1。",
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK",
+        "BLINDNESS",
+        "WEAK"
+      ]
+    },
+    {
+      "id": "UC65",
+      "name": "须佐能乎·半身形态",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "FORM",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "SUSANOO",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 15
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 8
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【形态·须佐】每回合自动获 15 点护甲，全伤害 +8，可激活须佐神器卡；失明度 +2。",
+      "keywords": [
+        "BLOCK",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC66",
+      "name": "须佐能乎·八坂之勾玉",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "MULTI_HIT",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 12,
+          "hits": 3
+        }
+      ],
+      "description": "【忍术·须佐】需处于任一须佐形态：发射勾玉造成 12 点伤害 × 3 次。",
+      "requirements": [
+        {
+          "type": "SUSANOO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": []
+    },
+    {
+      "id": "UC67",
+      "name": "须佐神器·十拳剑(鼬)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "TAIJUTSU",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "ARTIFACT",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 30
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 30,
+          "true_damage": true,
+          "conditions": [
+            {
+              "type": "TARGET_HP_BELOW_PERCENT",
+              "key": "",
+              "min": 20
+            }
+          ]
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【体术·须佐】需须佐形态：造成 30 点伤害；若敌方 HP < 20% 直接封印斩杀（对 Boss 额外 +30 真伤）；失明度 +2。",
+      "requirements": [
+        {
+          "type": "SUSANOO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "TAI_ATK",
+        "BLINDNESS",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UC68",
+      "name": "须佐神器·八咫镜(鼬)",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "YANG",
+      "tags": [
+        "SUSANOO",
+        "ARTIFACT",
+        "YANG"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 30,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_ELEMENT_SHIELD",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_BLINDNESS",
+          "value": 2,
+          "target": "SELF"
+        }
+      ],
+      "description": "【忍术·须佐】需须佐形态：获得 30 点绝对护盾（免疫并反弹 50% 五遁忍术伤害）；失明度 +2。",
+      "requirements": [
+        {
+          "type": "SUSANOO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK",
+        "BLINDNESS"
+      ]
+    },
+    {
+      "id": "UC69",
+      "name": "须佐能乎·乌天狗铠甲",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "UPGRADE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 22
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 20
+        }
+      ],
+      "description": "【形态·须佐】升级半身须佐：每回合获得 22 点护甲，全伤害 +12，并赋予飞行闪避加成。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC70",
+      "name": "完全体·须佐能乎",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "ULTIMATE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "FULL_SUSANOO",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BLOCK_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 35
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "ALL_DAMAGE_FLAT",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 18
+        }
+      ],
+      "description": "【形态·须佐】需[永恒万花筒]：每回合自动获 35 点护甲，全伤害 +18，免疫所有 ≤ 1 费的常规攻击。",
+      "requirements": [
+        {
+          "type": "ETERNAL_MANGEKYO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC71",
+      "name": "须佐能乎·劈山一击",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "TAIJUTSU",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 45,
+          "guaranteed_hit": true
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 999,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【体术·须佐】需[完全体须佐]：造成 45 点必中无视闪避伤害，震碎一切护甲。",
+      "requirements": [
+        {
+          "type": "FULL_SUSANOO",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BLOCK",
+        "TAI_ATK"
+      ]
+    },
+    {
+      "id": "UC72",
+      "name": "威装·须佐能乎",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "FORM",
+      "element": "YIN",
+      "tags": [
+        "SUSANOO",
+        "ULTIMATE",
+        "YIN"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "CRIT_CHANCE",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        },
+        {
+          "action": "GAIN_BLOCK",
+          "value": 15,
+          "target": "SELF"
+        }
+      ],
+      "description": "【形态·须佐】暴击率 +50%，每次发动攻击额外为你叠加 15 点护甲。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC73",
+      "name": "轮回眼觉醒",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "FORM",
+      "element": "SIX_PATHS",
+      "tags": [
+        "RINNEGAN",
+        "SIX_PATHS"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "RINNEGAN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "GAIN_MAX_CHAKRA",
+          "value": 1,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DRAW_PER_TURN",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 1
+        },
+        {
+          "action": "CLEAR_LOST_EYES",
+          "target": "SELF"
+        }
+      ],
+      "description": "【形态·轮回眼】觉醒轮回眼：清除所有已废眼、恢复双眼；查克拉上限 +1，免疫一切常规幻术，每回合多抽 1 张牌，解锁六道瞳术。",
+      "keywords": [
+        "RINNEGAN",
+        "LOST_EYES"
+      ]
+    },
+    {
+      "id": "UC74",
+      "name": "轮回眼·天手力",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "SPACE_TIME",
+      "tags": [
+        "RINNEGAN",
+        "COUNTER",
+        "SPACE_TIME"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_PERCENT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DODGE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 100
+        }
+      ],
+      "description": "【忍术·轮回眼】瞬发置换：完全免疫敌方本回合大招，并将 50% 伤害转移反弹回敌方自身。",
+      "keywords": []
+    },
+    {
+      "id": "UC75",
+      "name": "万象天引",
+      "clan": "UCHIHA",
+      "cost": 1,
+      "type": "NINJUTSU",
+      "element": "GRAVITY",
+      "tags": [
+        "RINNEGAN",
+        "GRAVITY"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "DODGE",
+          "target": "ENEMY"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "STEALTH",
+          "target": "ENEMY"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "VULNERABLE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·轮回眼】破除敌方[隐匿/闪避]，造成 10 点伤害并施加[易伤]（下回合受伤害 +35%）。",
+      "keywords": [
+        "STEALTH",
+        "VULNERABLE"
+      ]
+    },
+    {
+      "id": "UC76",
+      "name": "神罗天征",
+      "clan": "UCHIHA",
+      "cost": 2,
+      "type": "NINJUTSU",
+      "element": "REPULSION",
+      "tags": [
+        "RINNEGAN",
+        "REPULSION"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 20
+        },
+        {
+          "action": "GAIN_BLOCK",
+          "value": 18,
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_CLONES",
+          "value": 0,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·轮回眼】造成 20 点伤害，弹开陷阱与敌方分身，自身获得 18 点护甲。",
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "UC77",
+      "name": "地爆天星",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "GRAVITY",
+      "tags": [
+        "RINNEGAN",
+        "CONTROL",
+        "GRAVITY"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 40
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SEAL",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "STUN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【忍术·轮回眼】造成 40 点重力挤压伤害，并镇压封印敌方 1 回合（仅能做极低效挣扎）。",
+      "keywords": [
+        "STUN",
+        "SEAL"
+      ]
+    },
+    {
+      "id": "UC78",
+      "name": "轮墓·边狱(斑)",
+      "clan": "UCHIHA",
+      "cost": 3,
+      "type": "NINJUTSU",
+      "element": "SIX_PATHS",
+      "tags": [
+        "RINNEGAN",
+        "CLONE",
+        "SIX_PATHS"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "RINNEGAN_SHADOW",
+          "stacks": 2,
+          "duration": 3,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 15
+        }
+      ],
+      "description": "【忍术·轮回眼】召唤 2 个不可感知的轮墓影子：每回合自动造成 15 点无视防御真伤，并代你挡灾。",
+      "keywords": [
+        "SHADOW_CLONE"
+      ]
+    },
+    {
+      "id": "UC79",
+      "name": "天碍震星(斑)",
+      "clan": "UCHIHA",
+      "cost": 4,
+      "type": "NINJUTSU",
+      "element": "EARTH",
+      "tags": [
+        "SUSANOO",
+        "RINNEGAN",
+        "EARTH"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 35
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "METEOR",
+          "stacks": 1,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": false,
+          "status_value": 45
+        }
+      ],
+      "description": "【忍术·土·轮回眼】召唤双陨石坠落：本回合造成 35 点伤害，下回合开始再次坠落造成 45 点伤害并震晕目标。",
+      "keywords": []
+    },
+    {
+      "id": "UC80",
+      "name": "因陀罗之矢 / 六道雷枪",
+      "clan": "UCHIHA",
+      "cost": 5,
+      "type": "NINJUTSU",
+      "element": "LIGHTNING",
+      "tags": [
+        "ULTIMATE",
+        "EXHAUST",
+        "LIGHTNING"
+      ],
+      "unlock_tier": 1,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 115,
+          "ignore_block": true,
+          "true_damage": true
+        },
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 999,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【忍术·雷·消耗】需[完全体须佐]或[轮回眼]：造成 115 点毁灭雷枪伤害，清空敌方全部护甲与增益。",
+      "exhaust": true,
+      "requirements": [
+        {
+          "type": "FULL_SUSANOO",
+          "key": "",
+          "min": 0
+        },
+        {
+          "type": "RINNEGAN",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "require_any": true,
+      "keywords": [
+        "BLOCK"
+      ]
+    },
+    {
+      "id": "SM01",
+      "name": "忍犬·帕克小队",
+      "clan": "SUMMON",
+      "cost": 1,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "DOG"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场破除敌方[隐匿]；每回合末造成 4 点伤害并降低敌方速度 5 点。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "REMOVE_STATUS",
+            "key": "STEALTH",
+            "target": "ENEMY"
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 4
+          },
+          {
+            "action": "ADD_STATUS",
+            "key": "ROOT",
+            "stacks": 1,
+            "duration": 1,
+            "target": "ENEMY",
+            "debuff": true
+          }
+        ]
+      },
+      "keywords": [
+        "SPEED",
+        "STEALTH",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM02",
+      "name": "忍龟(凯的通灵)",
+      "clan": "SUMMON",
+      "cost": 1,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "TURTLE"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场获 10 点护甲；每回合末为你提供 6 点护甲。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "GAIN_BLOCK",
+            "value": 10,
+            "target": "SELF"
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "GAIN_BLOCK",
+            "value": 6,
+            "target": "SELF"
+          }
+        ]
+      },
+      "keywords": [
+        "BLOCK",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM03",
+      "name": "猿猴王·猿魔",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "MONKEY"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】期间你的体术伤害 +6；每回合末自动打击造成 10 点破甲伤害。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "ADD_STATUS",
+            "key": "TAIJUTSU_FLAT",
+            "stacks": 1,
+            "duration": 3,
+            "target": "SELF",
+            "debuff": false,
+            "status_value": 6
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 10
+          },
+          {
+            "action": "LOSE_BLOCK",
+            "value": 5,
+            "target": "ENEMY"
+          }
+        ]
+      },
+      "keywords": [
+        "ARMOR_BREAK",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM04",
+      "name": "镰鼬·镰多利",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "WEASEL"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场吹散敌方 1 个增益 Buff；每回合末造成 8 点风遁伤并破除 5 点护甲。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "DISPEL",
+            "value": 1,
+            "target": "ENEMY"
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 8
+          },
+          {
+            "action": "LOSE_BLOCK",
+            "value": 5,
+            "target": "ENEMY"
+          }
+        ]
+      },
+      "keywords": [
+        "BLOCK",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM05",
+      "name": "梦貘(团藏)",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "BAKU"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】期间你的风遁伤害 +5；每回合末削减敌方 8 点护甲并施加[易伤]。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "ADD_STATUS",
+            "key": "NINJUTSU_FLAT",
+            "stacks": 1,
+            "duration": 3,
+            "target": "SELF",
+            "debuff": false,
+            "status_value": 5
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "LOSE_BLOCK",
+            "value": 8,
+            "target": "ENEMY"
+          },
+          {
+            "action": "ADD_STATUS",
+            "key": "VULNERABLE",
+            "stacks": 1,
+            "duration": 1,
+            "target": "ENEMY",
+            "debuff": true
+          }
+        ]
+      },
+      "keywords": [
+        "BLOCK",
+        "VULNERABLE",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM06",
+      "name": "三重罗生门",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "GATE"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·1回合】瞬间拦截本回合受到的至多 45 点伤害，随后消散。",
+      "summon": {
+        "duration": 1,
+        "hp": 0,
+        "intercept": 45,
+        "on_summon": [],
+        "on_turn_end": []
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM07",
+      "name": "蛞蝓(纲手/小樱)",
+      "clan": "SUMMON",
+      "cost": 3,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "SLUG"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·4回合】登场净化自身 2 个负面状态；每回合末为你恢复 10 点 HP。",
+      "summon": {
+        "duration": 4,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "REMOVE_NEGATIVE",
+            "target": "SELF",
+            "amount": 2
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "HEAL",
+            "value": 10,
+            "target": "SELF"
+          }
+        ]
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM08",
+      "name": "蛤蟆吉 & 蛤蟆龙",
+      "clan": "SUMMON",
+      "cost": 1,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "TOAD"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】每回合末造成 7 点水遁伤害（若本回合你打出过风遁牌，伤害翻倍至 14 点）。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 7
+          }
+        ]
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM09",
+      "name": "蛤蟆健",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "TOAD"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场获 12 点护甲；每回合末提供 10 点护甲与 5 点受击反伤。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "GAIN_BLOCK",
+            "value": 12,
+            "target": "SELF"
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "GAIN_BLOCK",
+            "value": 10,
+            "target": "SELF"
+          }
+        ]
+      },
+      "keywords": [
+        "BLOCK",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM10",
+      "name": "蛤蟆文太",
+      "clan": "SUMMON",
+      "cost": 3,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "TOAD"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·4回合】登场劈斩造成 18 点伤害；每回合末造成 12 点伤害并泼洒蛤蟆油（目标下回合受火伤翻倍）。",
+      "summon": {
+        "duration": 4,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 18
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 12
+          }
+        ]
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM11",
+      "name": "深作与志麻(二大仙人)",
+      "clan": "SUMMON",
+      "cost": 4,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "TOAD",
+        "SAGE"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·4回合】每回合自动为你增加 +40 仙术槽，第 3 回合末自动释放[魔幻·蛤蟆临唱]强制眩晕敌方 1 回合。",
+      "summon": {
+        "duration": 4,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "ADD_STATUS",
+            "key": "NATURE_PER_TURN",
+            "stacks": 1,
+            "duration": 0,
+            "target": "SELF",
+            "debuff": false,
+            "status_value": 40
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "ADD_STATUS",
+            "key": "STUN",
+            "stacks": 1,
+            "duration": 1,
+            "target": "ENEMY",
+            "debuff": true
+          }
+        ]
+      },
+      "keywords": [
+        "NATURE_ENERGY",
+        "STUN",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM12",
+      "name": "九喇嘛(实体化尾兽)",
+      "clan": "SUMMON",
+      "cost": 4,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "BIJUU",
+        "KCM"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·4回合】需 KCM 模式：每回合末自动释放尾兽玉造成 22 点伤害，并回复你 1 点查克拉。",
+      "summon": {
+        "duration": 4,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 22
+          },
+          {
+            "action": "GAIN_CHAKRA",
+            "value": 1,
+            "target": "SELF"
+          }
+        ]
+      },
+      "requirements": [
+        {
+          "type": "KCM",
+          "key": "",
+          "min": 0
+        }
+      ],
+      "keywords": [
+        "BIJUU_GAUGE",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM13",
+      "name": "青蛇(佐助)",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "SNAKE"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】赋予你 +15% 闪避率；每回合末造成 8 点伤害并施加 2 层[中毒]。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "ADD_STATUS",
+            "key": "DODGE",
+            "stacks": 1,
+            "duration": 0,
+            "target": "SELF",
+            "debuff": false,
+            "status_value": 15
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 8
+          },
+          {
+            "action": "ADD_STATUS",
+            "key": "POISON",
+            "stacks": 2,
+            "duration": 0,
+            "target": "ENEMY",
+            "debuff": true
+          }
+        ]
+      },
+      "keywords": [
+        "POISON",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM14",
+      "name": "万蛇(高傲祭品)",
+      "clan": "SUMMON",
+      "cost": 3,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "SNAKE"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场咬噬造成 24 点伤害；每回合末造成 18 点高伤，但会吸取玩家 4 点 HP。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 24
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DEAL_DAMAGE",
+            "value": 18
+          },
+          {
+            "action": "DAMAGE_SELF",
+            "value": 4,
+            "target": "SELF"
+          }
+        ]
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM15",
+      "name": "忍鹰·加尔达",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "HAWK"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】赋予[空战优势]（近战体术闪避 +20%）；每回合末使你多抽 1 张牌。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "ADD_STATUS",
+            "key": "DODGE",
+            "stacks": 1,
+            "duration": 0,
+            "target": "SELF",
+            "debuff": false,
+            "status_value": 20
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "DRAW",
+            "value": 1
+          }
+        ]
+      },
+      "keywords": [
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SM16",
+      "name": "止水的乌鸦群",
+      "clan": "SUMMON",
+      "cost": 2,
+      "type": "SUMMON",
+      "element": "NONE",
+      "tags": [
+        "CROW"
+      ],
+      "unlock_tier": 2,
+      "effects": [],
+      "description": "【通灵·3回合】登场消除自身 1 层[失明度]或致盲敌方；每回合末干扰敌方使命中率 -20%。",
+      "summon": {
+        "duration": 3,
+        "hp": 0,
+        "intercept": 0,
+        "on_summon": [
+          {
+            "action": "CLEAR_BLINDNESS",
+            "target": "SELF"
+          }
+        ],
+        "on_turn_end": [
+          {
+            "action": "ADD_STATUS",
+            "key": "ACCURACY",
+            "stacks": 1,
+            "duration": 1,
+            "target": "ENEMY",
+            "debuff": true,
+            "status_value": -20
+          }
+        ]
+      },
+      "keywords": [
+        "BLINDNESS",
+        "BLIND_ACC",
+        "SUMMON"
+      ]
+    },
+    {
+      "id": "SC01",
+      "name": "秘卷·霸体",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "CLEAR_CONTROL",
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "CONTROL_IMMUNITY",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "DAMAGE_TAKEN_MULT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": -40
+        }
+      ],
+      "description": "【0费·CD 4】本回合进入[霸体]：完全免疫控制与击退，受到伤害降低 40%。",
+      "cooldown": 4,
+      "keywords": [
+        "SUPER_ARMOR",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC02",
+      "name": "秘卷·散",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DISPEL",
+          "value": 1,
+          "target": "ENEMY"
+        },
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        }
+      ],
+      "description": "【0费·CD 4】驱散敌方当前所有增益 Buff 与最多 30 点护甲，造成 6 点伤害。",
+      "cooldown": 4,
+      "keywords": [
+        "BLOCK",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC03",
+      "name": "秘卷·查克拉",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 2,
+          "target": "SELF"
+        },
+        {
+          "action": "DRAW",
+          "value": 1
+        }
+      ],
+      "description": "【0费·CD 4】立即回复 2 点查克拉，并抽 1 张牌。",
+      "cooldown": 4,
+      "keywords": [
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC04",
+      "name": "秘卷·风杀阵",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "SPEED",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true,
+          "status_value": -12
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "VULNERABLE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【0费·CD 3】造成 8 点风遁伤害，拉扯敌方使其速度 -12 且下回合受伤害 +20%。",
+      "cooldown": 3,
+      "keywords": [
+        "SPEED",
+        "VULNERABLE",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC05",
+      "name": "秘卷·扦插之术",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "ROOT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "VULNERABLE",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【0费·CD 4】使敌方[定身] 1 回合，且你本回合下一次攻击伤害 +35%。",
+      "cooldown": 4,
+      "keywords": [
+        "ROOT",
+        "VULNERABLE",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC06",
+      "name": "秘卷·雷电击",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 10,
+          "ignore_block": true
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "PARALYZE",
+          "stacks": 2,
+          "duration": 2,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【0费·CD 3】造成 10 点必中穿透雷伤，并施加 2 层[麻痹]。",
+      "cooldown": 3,
+      "keywords": [
+        "PARALYZE",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC07",
+      "name": "秘卷·冻雪",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 8
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "WEAKEN",
+          "stacks": 1,
+          "duration": 1,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【0费·CD 3】造成 8 点冰遁伤害，使敌方本回合攻击伤害 -30% 且速度 -10。",
+      "cooldown": 3,
+      "keywords": [
+        "SPEED",
+        "WEAK",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC08",
+      "name": "秘卷·阴愈伤灭",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "HEAL_PERCENT",
+          "value": 20,
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "BLEED",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "BURN",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "POISON",
+          "target": "SELF"
+        }
+      ],
+      "description": "【0费·CD 5】立刻恢复自身 20% 最大 HP，并清除[撕裂/灼烧/中毒]。",
+      "cooldown": 5,
+      "keywords": [
+        "BURN",
+        "TEAR",
+        "POISON",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC09",
+      "name": "秘卷·水冲波",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 12,
+          "target": "SELF"
+        }
+      ],
+      "description": "【0费·CD 3】获得 12 点护甲，击退敌方并打断普通非霸体连击加成。",
+      "cooldown": 3,
+      "keywords": [
+        "BLOCK",
+        "SUPER_ARMOR",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC10",
+      "name": "秘卷·土流枪",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 12
+        },
+        {
+          "action": "LOSE_BLOCK",
+          "value": 10,
+          "target": "ENEMY"
+        }
+      ],
+      "description": "【0费·CD 3】造成 12 点破甲伤害，使敌方当前护甲减半。",
+      "cooldown": 3,
+      "keywords": [
+        "BLOCK",
+        "ARMOR_BREAK",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC11",
+      "name": "秘卷·烈炎弹",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "DEAL_DAMAGE",
+          "value": 6
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "BURN",
+          "stacks": 5,
+          "duration": 0,
+          "target": "ENEMY",
+          "debuff": true
+        }
+      ],
+      "description": "【0费·CD 3】造成 6 点伤害，直接施加 5 层[灼烧]。",
+      "cooldown": 3,
+      "keywords": [
+        "BURN",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC12",
+      "name": "秘卷·禁术·保命(限1次)",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "CHEAT_DEATH",
+          "stacks": 1,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false
+        }
+      ],
+      "description": "【0费·限1次】激活后本回合内若受到致死伤害，强制锁血保留 1 点 HP 并获得 15 点护甲。",
+      "cooldown": 99,
+      "keywords": [
+        "BLOCK",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC13",
+      "name": "秘卷·复",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "COPY_LAST_CARD"
+        }
+      ],
+      "description": "【0费·CD 4】立即将你本回合打出的上一张非终极普通卡牌复制 1 张（0费临时牌）回手。",
+      "cooldown": 4,
+      "keywords": [
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC14",
+      "name": "秘卷·解印",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "REMOVE_STATUS",
+          "key": "SEAL",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CHAKRA_LOCK",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "CONFUSE",
+          "target": "SELF"
+        },
+        {
+          "action": "REMOVE_STATUS",
+          "key": "GENJUTSU_CONFUSE",
+          "target": "SELF"
+        },
+        {
+          "action": "GAIN_CHAKRA",
+          "value": 1,
+          "target": "SELF"
+        }
+      ],
+      "description": "【0费·CD 3】立即解除自身所有[封印/查克拉锁/幻术]，并获得 1 点查克拉。",
+      "cooldown": 3,
+      "keywords": [
+        "GENJUTSU_CONFUSE",
+        "SEAL",
+        "CHAKRA_LOCK",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC15",
+      "name": "秘卷·起爆阵",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "ADD_STATUS",
+          "key": "TRAP_EXPLOSIVE",
+          "stacks": 2,
+          "duration": 0,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 8
+        }
+      ],
+      "description": "【0费·CD 3】立即在场上布置 2 枚[起爆符]陷阱（每枚受击反伤 8 点并附加灼烧）。",
+      "cooldown": 3,
+      "keywords": [
+        "BURN",
+        "SECRET_SCROLL"
+      ]
+    },
+    {
+      "id": "SC16",
+      "name": "秘卷·八卦回天",
+      "clan": "SCROLL",
+      "cost": 0,
+      "type": "SCROLL",
+      "element": "NONE",
+      "tags": [
+        "SECRET_SCROLL"
+      ],
+      "unlock_tier": 2,
+      "effects": [
+        {
+          "action": "GAIN_BLOCK",
+          "value": 10,
+          "target": "SELF"
+        },
+        {
+          "action": "ADD_STATUS",
+          "key": "REFLECT_PERCENT",
+          "stacks": 1,
+          "duration": 1,
+          "target": "SELF",
+          "debuff": false,
+          "status_value": 50
+        }
+      ],
+      "description": "【0费·CD 4】获得 10 点护甲，且本回合反弹你所受伤害的 50%。",
+      "cooldown": 4,
+      "keywords": [
+        "BLOCK",
+        "SECRET_SCROLL"
+      ]
+    }
+  ]
+}

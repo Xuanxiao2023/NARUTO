@@ -1,0 +1,3154 @@
+{
+  "schema_version": 1,
+  "enemies": [
+    {
+      "id": "M1_01",
+      "name": "波之国浪人武士",
+      "act": "1",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 40,
+      "speed": 8,
+      "dodge": 0,
+      "block": 0,
+      "passives": [],
+      "skills": {
+        "S1": {
+          "name": "乱刀斩",
+          "intent": "乱刀斩",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 7,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "架刀防御",
+          "intent": "架刀防御",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 8,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "蓄力劈砍",
+          "intent": "蓄力劈砍 11伤",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 11,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M1_02",
+      "name": "雾隐暗杀下忍",
+      "act": "1",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 36,
+      "speed": 14,
+      "dodge": 15,
+      "block": 0,
+      "passives": [
+        "开局15%闪避"
+      ],
+      "skills": {
+        "S1": {
+          "name": "雾中千本",
+          "intent": "雾中千本",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER",
+              "hits": 2
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "水分身",
+          "intent": "水分身",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 6,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DODGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 15
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "背后偷袭",
+          "intent": "背后偷袭",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 10,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M1_03",
+      "name": "草忍毒术师",
+      "act": "1",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 42,
+      "speed": 10,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "攻击附带中毒"
+      ],
+      "skills": {
+        "S1": {
+          "name": "毒苦无",
+          "intent": "毒苦无",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 5,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "POISON",
+              "stacks": 2,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "毒雾喷射",
+          "intent": "毒雾喷射",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "WEAKEN",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M1_04",
+      "name": "音忍侦察兵",
+      "act": "1",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 45,
+      "speed": 12,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "音波干扰"
+      ],
+      "skills": {
+        "S1": {
+          "name": "苦无投掷",
+          "intent": "苦无投掷",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 6,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "响鸣穿",
+          "intent": "响鸣穿",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 7,
+              "target": "PLAYER",
+              "ignore_block": true
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "SPEED",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true,
+              "status_value": -4
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M2_01",
+      "name": "砂隐傀儡师",
+      "act": "2",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 78,
+      "speed": 11,
+      "dodge": 0,
+      "block": 12,
+      "passives": [
+        "开局自带12护甲"
+      ],
+      "skills": {
+        "S1": {
+          "name": "机关毒针",
+          "intent": "机关毒针",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 8,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "POISON",
+              "stacks": 3,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "傀儡修补",
+          "intent": "傀儡修补",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "机巧连击",
+          "intent": "机巧连击",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 6,
+              "target": "PLAYER",
+              "hits": 3
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M2_02",
+      "name": "咒印实验体(暴走)",
+      "act": "2",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 88,
+      "speed": 13,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "每回合结束自身攻击+2"
+      ],
+      "skills": {
+        "S1": {
+          "name": "狂爪撕咬",
+          "intent": "狂爪撕咬",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "咒印激发",
+          "intent": "咒印激发",
+          "effects": [
+            {
+              "action": "ADD_STATUS",
+              "key": "ALL_DAMAGE_FLAT",
+              "stacks": 1,
+              "duration": 9,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 10
+            },
+            {
+              "action": "DAMAGE_SELF",
+              "value": 5,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "重砸",
+          "intent": "重砸",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M2_03",
+      "name": "木叶叛忍小队",
+      "act": "2",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 82,
+      "speed": 15,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "团队配合"
+      ],
+      "skills": {
+        "S1": {
+          "name": "豪火球",
+          "intent": "豪火球",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 9,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BURN",
+              "stacks": 3,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "替身阵",
+          "intent": "替身阵",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 12,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "手里剑齐射",
+          "intent": "手里剑齐射",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 5,
+              "target": "PLAYER",
+              "hits": 3
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M2_04",
+      "name": "白绝侦查体",
+      "act": "2",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 75,
+      "speed": 10,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "受到木遁/火遁伤害+25%"
+      ],
+      "skills": {
+        "S1": {
+          "name": "孢子寄生",
+          "intent": "孢子寄生",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "SPORE",
+              "stacks": 1,
+              "duration": 3,
+              "target": "PLAYER",
+              "debuff": true
+            },
+            {
+              "action": "ADD_CURSE",
+              "card_id": "TOKEN_SPORE",
+              "amount": 1
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "潜地突袭",
+          "intent": "潜地突袭",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 14,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M3_01",
+      "name": "雨隐精锐暗部",
+      "act": "3",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 125,
+      "speed": 16,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "免疫普通致盲"
+      ],
+      "skills": {
+        "S1": {
+          "name": "如雨露千本",
+          "intent": "如雨露千本",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 5,
+              "target": "PLAYER",
+              "hits": 4
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "水遁·水牢",
+          "intent": "水遁·水牢",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHAKRA_LOCK",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "苦无暗杀",
+          "intent": "苦无暗杀",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 20,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M3_02",
+      "name": "地下黑市赏金猎人",
+      "act": "3",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 135,
+      "speed": 14,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "起爆符护身"
+      ],
+      "skills": {
+        "S1": {
+          "name": "爆破苦无",
+          "intent": "爆破苦无",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 16,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BURN",
+              "stacks": 4,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "赏金铁链",
+          "intent": "赏金铁链",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "ROOT",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "金遁护甲",
+          "intent": "金遁护甲",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 22,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "WEIGHT",
+        "sequence": [],
+        "weights": [
+          {
+            "skill": "S1",
+            "weight": 40
+          },
+          {
+            "skill": "S2",
+            "weight": 30
+          },
+          {
+            "skill": "S3",
+            "weight": 30
+          }
+        ]
+      }
+    },
+    {
+      "id": "M3_03",
+      "name": "天秤重吾原型体",
+      "act": "3",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 150,
+      "speed": 12,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "每次受击永久+1攻击"
+      ],
+      "skills": {
+        "S1": {
+          "name": "活塞拳蓄力",
+          "intent": "活塞拳蓄力",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 25,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHARGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "喷射重拳",
+          "intent": "喷射重拳",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 28,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "狂乱连打",
+          "intent": "狂乱连打",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 10,
+              "target": "PLAYER",
+              "hits": 2
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "M3_04",
+      "name": "木叶“根”部暗杀者",
+      "act": "3",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 130,
+      "speed": 18,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "免疫幻术"
+      ],
+      "skills": {
+        "S1": {
+          "name": "瞬身连斩",
+          "intent": "瞬身连斩",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 9,
+              "target": "PLAYER",
+              "hits": 2
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "封印符",
+          "intent": "封印符",
+          "effects": [
+            {
+              "action": "ADD_STATUS",
+              "key": "CARD_COST_UP",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "必杀一刀",
+          "intent": "必杀一刀",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 22,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "immune_genjutsu": true
+      }
+    },
+    {
+      "id": "M4_01",
+      "name": "强化版白绝大军",
+      "act": "4",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 185,
+      "speed": 15,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "群体再生"
+      ],
+      "skills": {
+        "S1": {
+          "name": "孢子大爆发",
+          "intent": "孢子大爆发",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "SPORE",
+              "stacks": 2,
+              "duration": 3,
+              "target": "PLAYER",
+              "debuff": true
+            },
+            {
+              "action": "ADD_CURSE",
+              "card_id": "TOKEN_SPORE",
+              "amount": 1
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "人海围殴",
+          "intent": "人海围殴",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 9,
+              "target": "PLAYER",
+              "hits": 3
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "heal_per_turn": 10
+      }
+    },
+    {
+      "id": "M4_02",
+      "name": "秽土转生·无名上忍",
+      "act": "4",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 195,
+      "speed": 18,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "不死之身：首次致命保留1HP"
+      ],
+      "skills": {
+        "S1": {
+          "name": "五遁连弹",
+          "intent": "五遁连弹",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER",
+              "hits": 2
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BURN",
+              "stacks": 3,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "禁术偷袭",
+          "intent": "禁术偷袭",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 28,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "WEIGHT",
+        "sequence": [],
+        "weights": [
+          {
+            "skill": "S1",
+            "weight": 50
+          },
+          {
+            "skill": "S2",
+            "weight": 50
+          }
+        ]
+      },
+      "mechanics": {
+        "first_fatal_survive": true
+      }
+    },
+    {
+      "id": "M4_03",
+      "name": "十尾分裂体(小型)",
+      "act": "4",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 220,
+      "speed": 14,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "免疫幻术与流血"
+      ],
+      "skills": {
+        "S1": {
+          "name": "尖刺齐射",
+          "intent": "尖刺齐射",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 8,
+              "target": "PLAYER",
+              "hits": 4
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": true
+        },
+        "S2": {
+          "name": "兽爪拍击",
+          "intent": "兽爪拍击",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 26,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "吞噬硬化",
+          "intent": "吞噬硬化",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 30,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "immune_genjutsu": true
+      }
+    },
+    {
+      "id": "M4_04",
+      "name": "十尾分裂体(大型巨兽)",
+      "act": "4",
+      "route": "ANY",
+      "kind": "MINION",
+      "hp": 240,
+      "speed": 10,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "每回合末恢复15护甲"
+      ],
+      "skills": {
+        "S1": {
+          "name": "蓄力凝缩查克拉",
+          "intent": "蓄力凝缩查克拉",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 20,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHARGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "小型尾兽炮",
+          "intent": "小型尾兽炮",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 38,
+              "target": "PLAYER",
+              "guaranteed_hit": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "block_per_turn": 15
+      }
+    },
+    {
+      "id": "E1_01",
+      "name": "桃地再不斩",
+      "act": "1",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 95,
+      "speed": 14,
+      "dodge": 25,
+      "block": 0,
+      "passives": [
+        "雾隐之术：前2回合闪避+40%"
+      ],
+      "skills": {
+        "S1": {
+          "name": "雾隐潜伏",
+          "intent": "雾隐潜伏",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 10,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DODGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 20
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "斩首大刀挥砍",
+          "intent": "斩首大刀挥砍",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 14,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BLEED",
+              "stacks": 2,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "水遁·大瀑布",
+          "intent": "水遁·大瀑布",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 20,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "E1_02",
+      "name": "音忍·托斯(音波)",
+      "act": "1",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 88,
+      "speed": 13,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "攻击穿透50%护甲"
+      ],
+      "skills": {
+        "S1": {
+          "name": "响鸣穿",
+          "intent": "响鸣穿",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 10,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "震荡耳膜",
+          "intent": "震荡耳膜",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 8,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "STUN",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "E1_03",
+      "name": "鬼鲛(30%象转分身)",
+      "act": "1",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 105,
+      "speed": 13,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "鲛肌削蓝"
+      ],
+      "skills": {
+        "S1": {
+          "name": "水遁·爆水冲波",
+          "intent": "水遁·爆水冲波",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 11,
+              "target": "PLAYER"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "鲛肌重击",
+          "intent": "鲛肌重击",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 14,
+              "target": "PLAYER"
+            },
+            {
+              "action": "LOSE_CHAKRA",
+              "value": 1,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "E2_01",
+      "name": "日向宁次",
+      "act": "2",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 150,
+      "speed": 18,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "回天反制：奇数回合反弹30%"
+      ],
+      "skills": {
+        "S1": {
+          "name": "八卦空掌",
+          "intent": "八卦空掌",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 14,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "八卦六十四掌",
+          "intent": "八卦六十四掌",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER",
+              "hits": 5
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHAKRA_LOCK",
+              "stacks": 2,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "回天",
+          "intent": "回天",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 20,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "E2_02",
+      "name": "君麻吕(地之咒印)",
+      "act": "2",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 165,
+      "speed": 16,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "尸骨脉：物理伤害-30%"
+      ],
+      "skills": {
+        "S1": {
+          "name": "柳之舞",
+          "intent": "柳之舞",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 8,
+              "target": "PLAYER",
+              "hits": 2
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "椿之舞",
+          "intent": "椿之舞",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 16,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BLEED",
+              "stacks": 2,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "早蕨之舞",
+          "intent": "早蕨之舞",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 28,
+              "target": "PLAYER"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 40,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "physical_reduction": 30,
+        "block_per_turn": 8
+      },
+      "phases": [
+        {
+          "threshold": 35,
+          "name": "早蕨之舞",
+          "mode": "SEQ",
+          "sequence": [
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E2_03",
+      "name": "赤砂之蝎(绯流琥)",
+      "act": "2",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 155,
+      "speed": 14,
+      "dodge": 0,
+      "block": 40,
+      "passives": [
+        "开局40点傀儡护甲"
+      ],
+      "skills": {
+        "S1": {
+          "name": "义手千本",
+          "intent": "义手千本",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 5,
+              "target": "PLAYER",
+              "hits": 4
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "POISON",
+              "stacks": 2,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "三代风影铁砂",
+          "intent": "三代风影铁砂",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 22,
+              "target": "PLAYER"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 18,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      }
+    },
+    {
+      "id": "E3_01",
+      "name": "角都(五颗心脏)",
+      "act": "3",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 260,
+      "speed": 15,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "地怨虞：阶段切换"
+      ],
+      "skills": {
+        "S1": {
+          "name": "风遁·压害",
+          "intent": "风遁·压害",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 24,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "雷遁·伪暗",
+          "intent": "雷遁·伪暗",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 22,
+              "target": "PLAYER",
+              "ignore_block": true
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "PARALYZE",
+              "stacks": 2,
+              "duration": 2,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "火遁·头刻苦",
+          "intent": "火遁·头刻苦",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BURN",
+              "stacks": 6,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S4": {
+          "name": "触手硬化",
+          "intent": "触手硬化",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 25,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "WEIGHT",
+        "sequence": [],
+        "weights": [
+          {
+            "skill": "S1",
+            "weight": 28
+          },
+          {
+            "skill": "S2",
+            "weight": 24
+          },
+          {
+            "skill": "S3",
+            "weight": 24
+          },
+          {
+            "skill": "S4",
+            "weight": 24
+          }
+        ]
+      },
+      "stages": [
+        {
+          "name": "风之心",
+          "hp": 65,
+          "mode": "WEIGHT",
+          "weights": [
+            {
+              "skill": "S1",
+              "weight": 50
+            },
+            {
+              "skill": "S4",
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "name": "雷之心",
+          "hp": 65,
+          "mode": "WEIGHT",
+          "weights": [
+            {
+              "skill": "S2",
+              "weight": 50
+            },
+            {
+              "skill": "S4",
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "name": "火之心",
+          "hp": 65,
+          "mode": "WEIGHT",
+          "weights": [
+            {
+              "skill": "S3",
+              "weight": 50
+            },
+            {
+              "skill": "S4",
+              "weight": 50
+            }
+          ]
+        },
+        {
+          "name": "土之心",
+          "hp": 65,
+          "mode": "SEQ",
+          "sequence": [
+            "S1",
+            "S2",
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E3_02",
+      "name": "迪达拉(艺术爆炸)",
+      "act": "3",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 240,
+      "speed": 16,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "每次行动塞入C1粘土炸弹"
+      ],
+      "skills": {
+        "S1": {
+          "name": "C2巨龙轰炸",
+          "intent": "C2巨龙轰炸",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BOMB",
+              "stacks": 1,
+              "duration": 3,
+              "target": "PLAYER",
+              "debuff": true
+            },
+            {
+              "action": "ADD_CURSE",
+              "card_id": "TOKEN_C1",
+              "amount": 1
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "替身闪避",
+          "intent": "替身闪避",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 20,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DODGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 25
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "C0·自爆",
+          "intent": "C0·自爆",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 80,
+              "target": "PLAYER",
+              "true_damage": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      },
+      "phases": [
+        {
+          "threshold": 20,
+          "name": "C0准备",
+          "mode": "SEQ",
+          "sequence": [
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "E3_03",
+      "name": "奇拉比(八尾牛鬼)",
+      "act": "3",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 280,
+      "speed": 17,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "八刀流：免疫常规幻术"
+      ],
+      "skills": {
+        "S1": {
+          "name": "荒缲鹭栖",
+          "intent": "荒缲鹭栖",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER",
+              "hits": 8
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        },
+        "S2": {
+          "name": "雷犁热刀",
+          "intent": "雷犁热刀",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 26,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "尾兽八卷",
+          "intent": "尾兽八卷",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 30,
+              "target": "SELF"
+            },
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "immune_genjutsu": true
+      }
+    },
+    {
+      "id": "E4_01",
+      "name": "志村团藏(十眼)",
+      "act": "4",
+      "route": "UCHIHA",
+      "kind": "ELITE",
+      "hp": 260,
+      "speed": 16,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "伊邪那岐：5层写轮眼计数"
+      ],
+      "skills": {
+        "S1": {
+          "name": "风遁·真空大玉",
+          "intent": "风遁·真空大玉",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 22,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "通灵梦貘",
+          "intent": "通灵梦貘",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 25,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "VULNERABLE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "里四象封印警告",
+          "intent": "里四象封印警告",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 30,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "izanagi_count": 5,
+        "izanagi_heal": 55
+      }
+    },
+    {
+      "id": "E4_02",
+      "name": "药师兜(龙地洞仙人)",
+      "act": "4",
+      "route": "ANY",
+      "kind": "ELITE",
+      "hp": 340,
+      "speed": 19,
+      "dodge": 20,
+      "block": 0,
+      "passives": [
+        "闭眼战法：免疫幻术"
+      ],
+      "skills": {
+        "S1": {
+          "name": "仙法·白激之术",
+          "intent": "仙法·白激之术",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 15,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CARD_COST_UP",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "仙法·无机转生",
+          "intent": "仙法·无机转生",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 30,
+              "target": "PLAYER",
+              "true_damage": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        },
+        "S3": {
+          "name": "音忍四人众附身",
+          "intent": "音忍四人众附身",
+          "effects": [
+            {
+              "action": "LOSE_CHAKRA",
+              "value": 2,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "POISON",
+              "stacks": 3,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "immune_genjutsu": true
+      }
+    },
+    {
+      "id": "E4_03",
+      "name": "宇智波带土(面具男)",
+      "act": "4",
+      "route": "UCHIHA",
+      "kind": "ELITE",
+      "hp": 320,
+      "speed": 20,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "神威虚化：偶数回合免疫"
+      ],
+      "skills": {
+        "S1": {
+          "name": "焰团扇火阵",
+          "intent": "焰团扇火阵",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 26,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "BURN",
+              "stacks": 6,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "黑棒突刺",
+          "intent": "黑棒突刺",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "even_turn_intangible": true
+      }
+    },
+    {
+      "id": "BOSS1_UZ",
+      "name": "白 — 魔镜冰晶",
+      "act": "1",
+      "route": "UZUMAKI",
+      "kind": "BOSS",
+      "hp": 115,
+      "speed": 14,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "魔镜冰晶：3面冰镜"
+      ],
+      "skills": {
+        "S1": {
+          "name": "魔镜冰晶",
+          "intent": "魔镜冰晶",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 4,
+              "target": "PLAYER",
+              "hits": 3
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "高速穿梭",
+          "intent": "高速穿梭",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "FROST",
+              "stacks": 1,
+              "duration": 2,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "死角必杀千本",
+          "intent": "死角必杀千本",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 16,
+              "target": "PLAYER",
+              "guaranteed_hit": true
+            }
+          ],
+          "attack_type": "TOOL",
+          "is_ranged": true,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "ice_mirror_count": 3,
+        "ice_mirror_shield": 6,
+        "ice_mirror_dodge": 10,
+        "ice_refresh_every": 0
+      }
+    },
+    {
+      "id": "BOSS1_UC",
+      "name": "大蛇丸（死亡森林伪装）",
+      "act": "1",
+      "route": "UCHIHA",
+      "kind": "BOSS",
+      "hp": 160,
+      "speed": 17,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "不死蛇蜕：每回合回6HP"
+      ],
+      "skills": {
+        "S1": {
+          "name": "威压凝视 + 潜影蛇手",
+          "intent": "威压凝视 + 潜影蛇手",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 10,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "WEAKEN",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "草薙剑延伸突刺",
+          "intent": "草薙剑延伸突刺",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 16,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "五行封印",
+          "intent": "五行封印",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHAKRA_LOCK",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S4": {
+          "name": "注入天之咒印",
+          "intent": "注入天之咒印",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CURSE",
+              "stacks": 1,
+              "duration": 2,
+              "target": "PLAYER",
+              "debuff": true
+            },
+            {
+              "action": "ADD_CURSE",
+              "card_id": "TOKEN_CURSE",
+              "amount": 1
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3",
+          "S4"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "heal_per_turn": 6
+      }
+    },
+    {
+      "id": "BOSS2_UZ",
+      "name": "我爱罗（半觉醒守鹤）",
+      "act": "2",
+      "route": "UZUMAKI",
+      "kind": "BOSS",
+      "hp": 245,
+      "speed": 13,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "砂之绝对防御"
+      ],
+      "skills": {
+        "S1": {
+          "name": "砂缚柩",
+          "intent": "砂缚柩",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "ROOT",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "砂之铠甲",
+          "intent": "砂之铠甲",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 25,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CHARGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "砂瀑送葬",
+          "intent": "砂瀑送葬",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 26,
+              "target": "PLAYER",
+              "guaranteed_hit": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S4": {
+          "name": "练空弹",
+          "intent": "练空弹",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 26,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "block_per_turn": 15
+      },
+      "phases": [
+        {
+          "threshold": 50,
+          "name": "半守鹤暴走",
+          "mode": "SEQ",
+          "sequence": [
+            "S4",
+            "S1",
+            "S3"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BOSS2_UC",
+      "name": "漩涡鸣人（终结谷·一尾妖狐）",
+      "act": "2",
+      "route": "UCHIHA",
+      "kind": "BOSS",
+      "hp": 255,
+      "speed": 18,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "妖狐外衣与分身海"
+      ],
+      "skills": {
+        "S1": {
+          "name": "多重影分身 + 鸣人连弹",
+          "intent": "多重影分身 + 鸣人连弹",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 6,
+              "target": "PLAYER",
+              "hits": 3
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DODGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 10
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "妖狐之手",
+          "intent": "妖狐之手",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 15,
+              "target": "PLAYER",
+              "guaranteed_hit": true
+            },
+            {
+              "action": "HEAL",
+              "value": 12,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "朱红螺旋丸",
+          "intent": "朱红螺旋丸",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 28,
+              "target": "PLAYER"
+            },
+            {
+              "action": "LOSE_BLOCK",
+              "value": 999,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "heal_per_turn": 12
+      }
+    },
+    {
+      "id": "BOSS3_UZ",
+      "name": "佩恩六道",
+      "act": "3",
+      "route": "UZUMAKI",
+      "kind": "BOSS",
+      "hp": 400,
+      "speed": 18,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "六道视野共享",
+        "三阶段接力"
+      ],
+      "skills": {
+        "S1": {
+          "name": "修罗道轰炸",
+          "intent": "修罗道轰炸",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 20,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "饿鬼道吸印",
+          "intent": "饿鬼道吸印",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "WEAKEN",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "地狱道回血",
+          "intent": "地狱道回血",
+          "effects": [
+            {
+              "action": "HEAL",
+              "value": 15,
+              "target": "SELF"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S4": {
+          "name": "畜生道通灵",
+          "intent": "畜生道通灵",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 16,
+              "target": "PLAYER"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 15,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S5": {
+          "name": "万象天引 + 黑棒",
+          "intent": "万象天引 + 黑棒",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 24,
+              "target": "PLAYER",
+              "guaranteed_hit": true
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "ROOT",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S6": {
+          "name": "神罗天征预备",
+          "intent": "神罗天征预备",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 35,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "REFLECT",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "set_reflect": true,
+          "ultimate": false
+        },
+        "S7": {
+          "name": "神罗天征",
+          "intent": "神罗天征",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 30,
+              "target": "PLAYER"
+            },
+            {
+              "action": "REMOVE_CLONES",
+              "value": 0,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [],
+        "weights": []
+      },
+      "mechanics": {
+        "damage_reduction": 0
+      },
+      "stages": [
+        {
+          "name": "修罗 + 饿鬼",
+          "hp": 160,
+          "mode": "SEQ",
+          "sequence": [
+            "S1",
+            "S2"
+          ]
+        },
+        {
+          "name": "地狱 + 畜生",
+          "hp": 120,
+          "mode": "SEQ",
+          "sequence": [
+            "S3",
+            "S4"
+          ]
+        },
+        {
+          "name": "天道",
+          "hp": 200,
+          "mode": "SEQ",
+          "sequence": [
+            "S5",
+            "S6",
+            "S7"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BOSS3_UC",
+      "name": "宇智波鼬（须佐能乎降临）",
+      "act": "3",
+      "route": "UCHIHA",
+      "kind": "BOSS",
+      "hp": 380,
+      "speed": 20,
+      "dodge": 15,
+      "block": 0,
+      "passives": [
+        "八咫镜减伤30%",
+        "病重每回合-15HP"
+      ],
+      "skills": {
+        "S1": {
+          "name": "幻术·月读",
+          "intent": "幻术·月读",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 20,
+              "target": "PLAYER",
+              "true_damage": true
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "CARD_COST_UP",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "GENJUTSU",
+          "is_ranged": true,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "天照",
+          "intent": "天照",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 15,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "AMATERASU",
+              "stacks": 5,
+              "duration": 0,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "须佐能乎·十拳剑",
+          "intent": "须佐能乎·十拳剑",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 34,
+              "target": "PLAYER"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 30,
+              "target": "SELF"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "SEAL",
+              "stacks": 1,
+              "duration": 1,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "damage_reduction": 30,
+        "self_damage_per_turn": 15
+      }
+    },
+    {
+      "id": "BOSS4_ALL",
+      "name": "大筒木辉夜（始球空间）",
+      "act": "4",
+      "route": "ALL",
+      "kind": "BOSS",
+      "hp": 560,
+      "speed": 22,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "免疫幻术与毒",
+        "天之御中"
+      ],
+      "skills": {
+        "S1": {
+          "name": "八十神空击",
+          "intent": "八十神空击",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 12,
+              "target": "PLAYER",
+              "hits": 3
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        },
+        "S2": {
+          "name": "共杀灰骨",
+          "intent": "共杀灰骨",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 18,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DECAY",
+              "stacks": 1,
+              "duration": 3,
+              "target": "PLAYER",
+              "debuff": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S3": {
+          "name": "空间转换 + 吸收查克拉",
+          "intent": "空间转换 + 吸收查克拉",
+          "effects": [
+            {
+              "action": "HEAL",
+              "value": 25,
+              "target": "SELF"
+            },
+            {
+              "action": "GAIN_BLOCK",
+              "value": 35,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S4": {
+          "name": "膨胀求道玉",
+          "intent": "膨胀求道玉",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 90,
+              "target": "PLAYER",
+              "true_damage": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "immune_genjutsu": true,
+        "space_rotation_every": 3,
+        "spaces": [
+          "LAVA",
+          "ICE",
+          "GRAVITY"
+        ],
+        "lava_damage": 10
+      },
+      "phases": [
+        {
+          "threshold": 25,
+          "name": "膨胀求道玉",
+          "mode": "SEQ",
+          "sequence": [
+            "S4"
+          ]
+        }
+      ]
+    },
+    {
+      "id": "BOSS4_TRUE_UZ",
+      "name": "终结谷·宇智波佐助（轮回眼完全体须佐）",
+      "act": "4",
+      "route": "UZUMAKI",
+      "kind": "BOSS",
+      "hp": 620,
+      "speed": 24,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "每2回合恢复须佐护甲",
+        "因陀罗之矢"
+      ],
+      "skills": {
+        "S1": {
+          "name": "天手力",
+          "intent": "天手力",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 35,
+              "target": "SELF"
+            },
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 20,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "因陀罗之矢",
+          "intent": "因陀罗之矢",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 60,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": true,
+          "ultimate": true
+        },
+        "S3": {
+          "name": "完全体须佐斩击",
+          "intent": "完全体须佐斩击",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 38,
+              "target": "PLAYER"
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": false,
+          "ultimate": true
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "block_per_turn": 35,
+        "damage_reduction": 15
+      }
+    },
+    {
+      "id": "BOSS4_TRUE_UC",
+      "name": "终结谷·漩涡鸣人（六道九喇嘛）",
+      "act": "4",
+      "route": "UCHIHA",
+      "kind": "BOSS",
+      "hp": 640,
+      "speed": 23,
+      "dodge": 0,
+      "block": 0,
+      "passives": [
+        "求道玉防御",
+        "六道影分身齐射"
+      ],
+      "skills": {
+        "S1": {
+          "name": "六道影分身",
+          "intent": "六道影分身",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 24,
+              "target": "PLAYER"
+            },
+            {
+              "action": "ADD_STATUS",
+              "key": "DODGE",
+              "stacks": 1,
+              "duration": 1,
+              "target": "SELF",
+              "debuff": true,
+              "status_value": 15
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        },
+        "S2": {
+          "name": "六道·超大玉螺旋手里剑",
+          "intent": "六道·超大玉螺旋手里剑",
+          "effects": [
+            {
+              "action": "DEAL_DAMAGE",
+              "value": 58,
+              "target": "PLAYER",
+              "ignore_block": true
+            }
+          ],
+          "attack_type": "TAIJUTSU",
+          "is_ranged": true,
+          "ultimate": true
+        },
+        "S3": {
+          "name": "求道玉防御",
+          "intent": "求道玉防御",
+          "effects": [
+            {
+              "action": "GAIN_BLOCK",
+              "value": 30,
+              "target": "SELF"
+            }
+          ],
+          "attack_type": "NINJUTSU",
+          "is_ranged": false,
+          "ultimate": false
+        }
+      },
+      "ai": {
+        "mode": "SEQ",
+        "sequence": [
+          "S1",
+          "S2",
+          "S3"
+        ],
+        "weights": []
+      },
+      "mechanics": {
+        "damage_reduction": 25,
+        "immune_genjutsu": true
+      }
+    }
+  ]
+}

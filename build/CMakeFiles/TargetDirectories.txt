@@ -1,0 +1,7 @@
+D:/Harness/Game/NARUTO/build/CMakeFiles/naruto_core.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/naruto_cli.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/test_battle.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/test_enemy_ai.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/test.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/edit_cache.dir
+D:/Harness/Game/NARUTO/build/CMakeFiles/rebuild_cache.dir

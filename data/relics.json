@@ -1,0 +1,165 @@
+{
+  "schema_version": 1,
+  "relics": [
+    {
+      "id": "R01",
+      "name": "木叶护额",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "每场战斗第 1 回合开始时获得 10 点护甲。",
+      "effects": { "first_turn_block": 10 }
+    },
+    {
+      "id": "R02",
+      "name": "一乐拉面VIP卡",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "商店 7 折；休息点额外回复 10 HP。",
+      "effects": { "shop_discount": 0.3, "rest_heal_bonus": 10 }
+    },
+    {
+      "id": "R03",
+      "name": "兵粮丸便携袋",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "每场战斗第 1 回合额外抽 2 张牌。",
+      "effects": { "first_turn_draw": 2 }
+    },
+    {
+      "id": "R04",
+      "name": "磨刀石苦无",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "所有体术与忍具卡基础伤害 +2。",
+      "effects": { "tag_damage": { "TAIJUTSU": 2, "TOOL": 2 } }
+    },
+    {
+      "id": "R05",
+      "name": "火遁卷轴残页",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "施加灼烧或黑炎时额外 +1 层。",
+      "effects": { "burn_bonus": 1 }
+    },
+    {
+      "id": "R06",
+      "name": "雷遁护腕",
+      "rarity": "COMMON",
+      "route": "ANY",
+      "description": "敌人每有 1 层麻痹，你对其伤害 +15%。",
+      "effects": { "paralyze_damage_pct": 15 }
+    },
+    {
+      "id": "R07",
+      "name": "替身木头(高级)",
+      "rarity": "RARE",
+      "route": "ANY",
+      "description": "每场战斗首次受到超过 20 点的单次伤害时，伤害减半。",
+      "effects": { "first_big_hit_halve": true }
+    },
+    {
+      "id": "R08",
+      "name": "水门的特制苦无",
+      "rarity": "RARE",
+      "route": "UZUMAKI",
+      "description": "战斗开始时给敌人贴上 1 层飞雷神术式标记。",
+      "effects": { "start_mark": 1 }
+    },
+    {
+      "id": "R09",
+      "name": "影分身护腕",
+      "rarity": "RARE",
+      "route": "UZUMAKI",
+      "description": "影分身上限 +2，每个分身回合末齐射伤害 +2。",
+      "effects": { "clone_cap_bonus": 2, "clone_volley_bonus": 2 }
+    },
+    {
+      "id": "R10",
+      "name": "漩涡红发发绳",
+      "rarity": "RARE",
+      "route": "UZUMAKI",
+      "description": "每次使用封印类卡牌时回复 5 HP。",
+      "effects": { "seal_heal": 5 }
+    },
+    {
+      "id": "R11",
+      "name": "宇智波折扇吊坠",
+      "rarity": "RARE",
+      "route": "UCHIHA",
+      "description": "成功闪避敌人攻击时，对敌人造成 6 点反击伤害。",
+      "effects": { "dodge_counter": 6 }
+    },
+    {
+      "id": "R12",
+      "name": "止水的万花筒眼药水",
+      "rarity": "RARE",
+      "route": "UCHIHA",
+      "description": "每回合自动消除 1 层失明度；无失明时回复 3 HP。",
+      "effects": { "blindness_recovery": 1 }
+    },
+    {
+      "id": "R13",
+      "name": "三代火影的烟斗",
+      "rarity": "RARE",
+      "route": "ANY",
+      "description": "战斗开始时随机精通一项五遁，对应忍术伤害 +4。",
+      "effects": { "element_damage": 4 }
+    },
+    {
+      "id": "R14",
+      "name": "晓组织红云袍",
+      "rarity": "EPIC",
+      "route": "ANY",
+      "description": "每回合额外 1 查克拉，但最大 HP -10。",
+      "effects": { "chakra_per_turn": 1, "max_hp_delta": -10 }
+    },
+    {
+      "id": "R15",
+      "name": "通灵兽契约卷轴",
+      "rarity": "EPIC",
+      "route": "ANY",
+      "description": "通灵兽栏位 +1，通灵兽持续回合 +1。",
+      "effects": { "summon_slots": 2, "summon_duration_bonus": 1 }
+    },
+    {
+      "id": "R16",
+      "name": "秘卷双持忍囊",
+      "rarity": "EPIC",
+      "route": "ANY",
+      "description": "秘卷槽 +1，秘卷冷却 -1 回合。",
+      "effects": { "scroll_slots": 2, "scroll_cd_reduction": 1 }
+    },
+    {
+      "id": "R17",
+      "name": "柱间细胞培养皿",
+      "rarity": "LEGENDARY",
+      "route": "ANY",
+      "description": "最大 HP +25，每回合回复 5 HP，免疫普通中毒。",
+      "effects": { "max_hp_delta": 25, "heal_per_turn": 5, "poison_immune": true }
+    },
+    {
+      "id": "R18",
+      "name": "九尾查克拉碎片",
+      "rarity": "LEGENDARY",
+      "route": "ANY",
+      "description": "HP 低于 50% 时，每回合 +1 查克拉且全攻击 +5。",
+      "effects": { "low_hp_chakra": 1, "low_hp_damage": 5 }
+    },
+    {
+      "id": "R19",
+      "name": "六道锡杖模型",
+      "rarity": "LEGENDARY",
+      "route": "ANY",
+      "description": "首次打出费用≥3 的终极忍术时，费用 -1。",
+      "effects": { "ultimate_discount": 1 }
+    },
+    {
+      "id": "R20",
+      "name": "火影斗笠",
+      "rarity": "LEGENDARY",
+      "route": "ANY",
+      "description": "死亡时抵消致死伤害并回复 50% HP（整局一次）。",
+      "effects": { "cheat_death": true }
+    }
+  ]
+}
